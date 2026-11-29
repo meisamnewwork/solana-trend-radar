@@ -14713,17 +14713,17 @@
     "name": "Rocket Raccoon",
     "pair_address": "9NLFujwRhgQYXkW2jUkKa1GjVtiBXaty2ad4QrysCkkE",
     "launched_at_utc": "2026-11-21T11:41:08+00:00",
-    "age_days_at_last_seen": 8.1,
-    "last_seen_utc": "2026-11-29T13:59:02.583741+00:00",
+    "age_days_at_last_seen": 8.41,
+    "last_seen_utc": "2026-11-29T21:36:54.683850+00:00",
     "boost_amount": 10.0,
     "boost_total_amount": 10.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 0.0007259,
-    "market_cap": 702478.0,
-    "liquidity_usd": 81224.6,
+    "price_usd": 1.657e-05,
+    "market_cap": 16039.0,
+    "liquidity_usd": 10340.36,
     "dexscreener_url": "https://dexscreener.com/solana/9nlfujwrhgqyxkw2jukka1gjvtibxaty2ad4qrysckke",
     "rugcheck_url": "https://rugcheck.xyz/tokens/6C9r2gzu8Pr54hTevHo3x5gSj9JqtpApj7obJnrtpump",
     "added_at_utc": "2026-11-22T11:45:45.305136+00:00"
@@ -15109,15 +15109,16 @@
     "name": "Fusion",
     "pair_address": "6yCYWHUuYt38uzSEFwrx2nPcDULAzqjvursxFFxSC3tr",
     "launched_at_utc": "2026-11-24T15:41:16+00:00",
-    "age_days_at_last_seen": 4.34,
-    "last_seen_utc": "2026-11-28T23:50:01.087942+00:00",
+    "age_days_at_last_seen": 5.25,
+    "last_seen_utc": "2026-11-29T21:36:54.683850+00:00",
     "boost_amount": 10.0,
     "boost_total_amount": 10.0,
     "boost_sources": [
-      "latest-boosted"
+      "latest-boosted",
+      "top-boosted"
     ],
-    "price_usd": 8.88e-06,
-    "market_cap": 8880.75,
+    "price_usd": 9.227e-06,
+    "market_cap": 9227.49,
     "liquidity_usd": null,
     "dexscreener_url": "https://dexscreener.com/solana/6ycywhuuyt38uzsefwrx2npcdulazqjvursxffxsc3tr",
     "rugcheck_url": "https://rugcheck.xyz/tokens/EFXC6P572dNJgN8heXwd2uDcF5wn2fgA124jLhVspump",
@@ -15399,17 +15400,17 @@
     "name": "Wizard Cat",
     "pair_address": "3NNdU4sniU59ZoPc1JeBZ2SPDxCxzeA5ffG5NwKzdach",
     "launched_at_utc": "2026-11-24T19:52:07+00:00",
-    "age_days_at_last_seen": 4.75,
-    "last_seen_utc": "2026-11-29T13:59:02.583741+00:00",
+    "age_days_at_last_seen": 5.07,
+    "last_seen_utc": "2026-11-29T21:36:54.683850+00:00",
     "boost_amount": 10.0,
     "boost_total_amount": 10.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 2.451e-05,
-    "market_cap": 23248.0,
-    "liquidity_usd": 10465.44,
+    "price_usd": 3.17e-05,
+    "market_cap": 30067.0,
+    "liquidity_usd": 12074.5,
     "dexscreener_url": "https://dexscreener.com/solana/3nndu4sniu59zopc1jebz2spdxcxzea5ffg5nwkzdach",
     "rugcheck_url": "https://rugcheck.xyz/tokens/6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump",
     "added_at_utc": "2026-11-27T10:26:33.151438+00:00"
@@ -15608,17 +15609,17 @@
     "name": "MOSTO",
     "pair_address": "6mBVQnyJf3Unm3WSL2NcJNA9ijRe7TfrCT6yhDMD7qvr",
     "launched_at_utc": "2026-11-27T07:57:40+00:00",
-    "age_days_at_last_seen": 1.88,
-    "last_seen_utc": "2026-11-29T04:58:11.700824+00:00",
+    "age_days_at_last_seen": 2.57,
+    "last_seen_utc": "2026-11-29T21:36:54.683850+00:00",
     "boost_amount": 50.0,
     "boost_total_amount": 50.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 2.168e-05,
-    "market_cap": 21683.0,
-    "liquidity_usd": 9158.6,
+    "price_usd": 5.091e-05,
+    "market_cap": 50906.0,
+    "liquidity_usd": 14792.27,
     "dexscreener_url": "https://dexscreener.com/solana/6mbvqnyjf3unm3wsl2ncjna9ijre7tfrct6yhdmd7qvr",
     "rugcheck_url": "https://rugcheck.xyz/tokens/RecRFwNXRbTuDwDnvokNv5h4hLQubaDZMJwKfshpump",
     "added_at_utc": "2026-11-28T10:19:38.933846+00:00"
@@ -15814,17 +15815,17 @@
     "name": "Steady",
     "pair_address": "FA2wage4WKTwYgtPmkaxsegNYze7Anje4bYzZLHyMTkA",
     "launched_at_utc": "2026-11-28T00:04:40+00:00",
-    "age_days_at_last_seen": 1.58,
-    "last_seen_utc": "2026-11-29T13:59:02.583741+00:00",
+    "age_days_at_last_seen": 1.9,
+    "last_seen_utc": "2026-11-29T21:36:54.683850+00:00",
     "boost_amount": 500.0,
-    "boost_total_amount": 1000.0,
+    "boost_total_amount": 500.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 0.0004482,
-    "market_cap": 446681.0,
-    "liquidity_usd": 95215.74,
+    "price_usd": 0.0006558,
+    "market_cap": 653538.0,
+    "liquidity_usd": 115767.12,
     "dexscreener_url": "https://dexscreener.com/solana/fa2wage4wktwygtpmkaxsegnyze7anje4byzzlhymtka",
     "rugcheck_url": "https://rugcheck.xyz/tokens/AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
     "added_at_utc": "2026-11-29T04:58:11.700824+00:00"
@@ -15869,5 +15870,47 @@
     "dexscreener_url": "https://dexscreener.com/solana/9df6f6brtkvslux3jmjiwkpsxnmslgcje17ftxzbv9ct",
     "rugcheck_url": "https://rugcheck.xyz/tokens/AqmdZvNtiDbMq5SifeZGNc8ydDidp1sLr6AtbqqCs5S2",
     "added_at_utc": "2026-11-29T13:59:02.583741+00:00"
+  },
+  "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump": {
+    "token_address": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
+    "symbol": "XRP1000",
+    "name": "XRP1000",
+    "pair_address": "56YZtoeD2FaFuAkuP6pcYTvYW6quUCNGJERPcr9JXvFY",
+    "launched_at_utc": "2026-11-28T19:51:13+00:00",
+    "age_days_at_last_seen": 1.07,
+    "last_seen_utc": "2026-11-29T21:36:54.683850+00:00",
+    "boost_amount": 100.0,
+    "boost_total_amount": 100.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 0.0001819,
+    "market_cap": 181956.0,
+    "liquidity_usd": 30111.37,
+    "dexscreener_url": "https://dexscreener.com/solana/56yztoed2fafuakup6pcytvyw6quucngjerpcr9jxvfy",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
+    "added_at_utc": "2026-11-29T21:36:54.683850+00:00"
+  },
+  "Hh59DcLYgMZA9y6Zrhzu9n58v9cTV4dgK6BVjWEFpump": {
+    "token_address": "Hh59DcLYgMZA9y6Zrhzu9n58v9cTV4dgK6BVjWEFpump",
+    "symbol": "AUMEME",
+    "name": "AURUM",
+    "pair_address": "6Hio46pZhMtBFN8AsPV7no3SXwpp8zaMUmFHsp4v8xHt",
+    "launched_at_utc": "2026-11-28T21:09:11+00:00",
+    "age_days_at_last_seen": 1.02,
+    "last_seen_utc": "2026-11-29T21:36:54.683850+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 3.942e-06,
+    "market_cap": 3943.0,
+    "liquidity_usd": null,
+    "dexscreener_url": "https://dexscreener.com/solana/6hio46pzhmtbfn8aspv7no3sxwpp8zamumfhsp4v8xht",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/Hh59DcLYgMZA9y6Zrhzu9n58v9cTV4dgK6BVjWEFpump",
+    "added_at_utc": "2026-11-29T21:36:54.683850+00:00"
   }
 }
