@@ -15232,17 +15232,17 @@
     "name": "Santa Coin",
     "pair_address": "4P4WjRDEihtBCa4M1Fnrvf1f9JuLspqzo1smCR1Mnr7v",
     "launched_at_utc": "2026-11-24T17:12:22+00:00",
-    "age_days_at_last_seen": 2.36,
-    "last_seen_utc": "2026-11-27T01:55:38.757518+00:00",
-    "boost_amount": 50.0,
-    "boost_total_amount": 50.0,
+    "age_days_at_last_seen": 5.82,
+    "last_seen_utc": "2026-11-30T12:56:00.681256+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 0.0001748,
-    "market_cap": 174890.0,
-    "liquidity_usd": 24244.39,
+    "price_usd": 0.00017,
+    "market_cap": 170058.0,
+    "liquidity_usd": 24411.26,
     "dexscreener_url": "https://dexscreener.com/solana/4p4wjrdeihtbca4m1fnrvf1f9julspqzo1smcr1mnr7v",
     "rugcheck_url": "https://rugcheck.xyz/tokens/CcpN5RXTEjbRqbtuHoxyiMZorzsghbfpeyYQjSvTgS27",
     "added_at_utc": "2026-11-26T00:16:59.829280+00:00"
@@ -15877,17 +15877,17 @@
     "name": "XRP1000",
     "pair_address": "56YZtoeD2FaFuAkuP6pcYTvYW6quUCNGJERPcr9JXvFY",
     "launched_at_utc": "2026-11-28T19:51:13+00:00",
-    "age_days_at_last_seen": 1.3,
-    "last_seen_utc": "2026-11-30T02:56:43.254706+00:00",
+    "age_days_at_last_seen": 1.71,
+    "last_seen_utc": "2026-11-30T12:56:00.681256+00:00",
     "boost_amount": 100.0,
     "boost_total_amount": 100.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 0.0002009,
-    "market_cap": 200940.0,
-    "liquidity_usd": 31956.42,
+    "price_usd": 0.0001929,
+    "market_cap": 192934.0,
+    "liquidity_usd": 31354.19,
     "dexscreener_url": "https://dexscreener.com/solana/56yztoed2fafuakup6pcytvyw6quucngjerpcr9jxvfy",
     "rugcheck_url": "https://rugcheck.xyz/tokens/BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
     "added_at_utc": "2026-11-29T21:36:54.683850+00:00"
@@ -15933,5 +15933,47 @@
     "dexscreener_url": "https://dexscreener.com/solana/jxmof7kejucggxut83ax8vzvlkbejzmaoazj6gfzzgh",
     "rugcheck_url": "https://rugcheck.xyz/tokens/GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump",
     "added_at_utc": "2026-11-30T02:56:43.254706+00:00"
+  },
+  "34WzfPysegNWGzYRSUV49SfwHFiwsHpRRK173Psrpump": {
+    "token_address": "34WzfPysegNWGzYRSUV49SfwHFiwsHpRRK173Psrpump",
+    "symbol": "SANTA",
+    "name": "SANTA MONTANA",
+    "pair_address": "FgxZqFP8FECG4QwGDdwfZeFDnxLgQzK78CFCXqSDg7k",
+    "launched_at_utc": "2026-11-29T06:26:40+00:00",
+    "age_days_at_last_seen": 1.27,
+    "last_seen_utc": "2026-11-30T12:56:00.681256+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 3.455e-05,
+    "market_cap": 34556.0,
+    "liquidity_usd": 11942.07,
+    "dexscreener_url": "https://dexscreener.com/solana/fgxzqfp8fecg4qwgddwfzefdnxlgqzk78cfcxqsdg7k",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/34WzfPysegNWGzYRSUV49SfwHFiwsHpRRK173Psrpump",
+    "added_at_utc": "2026-11-30T12:56:00.681256+00:00"
+  },
+  "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": {
+    "token_address": "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
+    "symbol": "MoonBoy",
+    "name": "MoonBoy",
+    "pair_address": "DkNJBoh2KngPNumX5BdEakmpX2fYPNu57xZFn6C2dRE1",
+    "launched_at_utc": "2026-11-27T20:39:24+00:00",
+    "age_days_at_last_seen": 2.68,
+    "last_seen_utc": "2026-11-30T12:56:00.681256+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 0.0006379,
+    "market_cap": 636796.0,
+    "liquidity_usd": 82736.09,
+    "dexscreener_url": "https://dexscreener.com/solana/dknjboh2kngpnumx5bdeakmpx2fypnu57xzfn6c2dre1",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
+    "added_at_utc": "2026-11-30T12:56:00.681256+00:00"
   }
 }
