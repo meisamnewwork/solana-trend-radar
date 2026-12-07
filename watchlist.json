@@ -7627,9 +7627,9 @@
     "name": "Jimmy Rustles",
     "pair_address": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
     "launched_at_utc": "2026-11-23T21:11:11+00:00",
-    "age_days_at_last_seen": 12.45,
-    "last_seen_utc": "2026-12-06T07:56:12.147565+00:00",
-    "last_rank": 17,
+    "age_days_at_last_seen": 13.29,
+    "last_seen_utc": "2026-12-07T04:13:47.305815+00:00",
+    "last_rank": 12,
     "price_usd": 0.0002384,
     "market_cap": 222662.0,
     "liquidity_usd": 47595.31,
@@ -8494,19 +8494,22 @@
     "name": "So Did Jesus",
     "pair_address": "6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby",
     "launched_at_utc": "2026-12-04T05:32:38+00:00",
-    "age_days_at_last_seen": 2.73,
-    "last_seen_utc": "2026-12-06T23:01:29.140935+00:00",
-    "last_rank": 6,
-    "price_usd": 0.00020245914786013345,
-    "market_cap": 202459.1479,
-    "liquidity_usd": 37110.2423,
+    "age_days_at_last_seen": 2.95,
+    "last_seen_utc": "2026-12-07T04:13:47.534226+00:00",
+    "last_rank": 7,
+    "price_usd": 0.0001191,
+    "market_cap": 119045.0,
+    "liquidity_usd": 28468.39,
     "dexscreener_url": "https://dexscreener.com/solana/6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby",
     "rugcheck_url": "https://rugcheck.xyz/tokens/4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
     "added_at_utc": "2026-12-05T09:26:52.169224+00:00",
     "first_seen_rank": 2,
     "sources": [
-      "geckoterminal"
-    ]
+      "geckoterminal",
+      "dexscreener"
+    ],
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0
   },
   "9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump": {
     "token_address": "9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump",
@@ -8554,9 +8557,9 @@
     "name": "Pump Quantum Fepe",
     "pair_address": "2kL8RRToQjbs1n4oWzELA7G359Fmq4ADiMBrnzA8v8vj",
     "launched_at_utc": "2026-12-04T17:17:35+00:00",
-    "age_days_at_last_seen": 2.24,
-    "last_seen_utc": "2026-12-06T23:01:29.416951+00:00",
-    "last_rank": 3,
+    "age_days_at_last_seen": 2.46,
+    "last_seen_utc": "2026-12-07T04:13:47.305815+00:00",
+    "last_rank": 4,
     "price_usd": 3.125e-05,
     "market_cap": 31225.0,
     "liquidity_usd": 11059.9,
@@ -8647,6 +8650,46 @@
     "rugcheck_url": "https://rugcheck.xyz/tokens/5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump",
     "added_at_utc": "2026-12-06T23:01:29.140935+00:00",
     "first_seen_rank": 15,
+    "sources": [
+      "geckoterminal"
+    ]
+  },
+  "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump": {
+    "token_address": "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump",
+    "symbol": "TEST",
+    "name": "Testicular",
+    "pair_address": "5GgUA8FEEL8gpwCWjTDNaBs3CabmsBoqdKgZMQL95vfz",
+    "launched_at_utc": "2026-12-06T02:42:00+00:00",
+    "age_days_at_last_seen": 1.06,
+    "last_seen_utc": "2026-12-07T04:13:47.305815+00:00",
+    "last_rank": 10,
+    "price_usd": 7.840961248299421e-05,
+    "market_cap": 76290.7745126558,
+    "liquidity_usd": 19190.8033,
+    "dexscreener_url": "https://dexscreener.com/solana/5GgUA8FEEL8gpwCWjTDNaBs3CabmsBoqdKgZMQL95vfz",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump",
+    "added_at_utc": "2026-12-07T04:13:47.305815+00:00",
+    "first_seen_rank": 10,
+    "sources": [
+      "geckoterminal"
+    ]
+  },
+  "DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump": {
+    "token_address": "DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump",
+    "symbol": "qrBTC",
+    "name": "Quantum Resistant Bitcoin",
+    "pair_address": "5fQaMNMbciVLQYC6AQBfaP6rSyxEFhE62UhtsXVkcZxY",
+    "launched_at_utc": "2026-12-06T03:11:13+00:00",
+    "age_days_at_last_seen": 1.04,
+    "last_seen_utc": "2026-12-07T04:13:47.305815+00:00",
+    "last_rank": 17,
+    "price_usd": 0.00021492941930982383,
+    "market_cap": 217050.372687779,
+    "liquidity_usd": 31910.7535,
+    "dexscreener_url": "https://dexscreener.com/solana/5fQaMNMbciVLQYC6AQBfaP6rSyxEFhE62UhtsXVkcZxY",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump",
+    "added_at_utc": "2026-12-07T04:13:47.305815+00:00",
+    "first_seen_rank": 17,
     "sources": [
       "geckoterminal"
     ]
@@ -24333,17 +24376,17 @@
     "name": "はむにぎり",
     "pair_address": "4SxHduBdwpKhRMoVgWhuaHkCbGB1pFwfwCHv52RXGEh5",
     "launched_at_utc": "2026-12-01T00:05:38+00:00",
-    "age_days_at_last_seen": 5.33,
-    "last_seen_utc": "2026-12-06T07:56:12.375975+00:00",
-    "boost_amount": 10.0,
-    "boost_total_amount": 10.0,
+    "age_days_at_last_seen": 6.17,
+    "last_seen_utc": "2026-12-07T04:13:47.534226+00:00",
+    "boost_amount": 30.0,
+    "boost_total_amount": 30.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 1.436e-05,
-    "market_cap": 14349.0,
-    "liquidity_usd": 6734.58,
+    "price_usd": 2.728e-05,
+    "market_cap": 27255.0,
+    "liquidity_usd": 9856.79,
     "dexscreener_url": "https://dexscreener.com/solana/4sxhdubdwpkhrmovgwhuahkcbgb1pfwfwchv52rxgeh5",
     "rugcheck_url": "https://rugcheck.xyz/tokens/EBwiomLkxztRzkcJEyYE4faqx7avmEAgLQR12eJQ2Muw",
     "added_at_utc": "2026-12-02T17:10:29.898260+00:00",
@@ -25007,20 +25050,44 @@
     "name": "jobcat",
     "pair_address": "GUyeFj3BFBfrL8EdzhqEVR2Hsk6vQR7K84Tw3PpeRb5u",
     "launched_at_utc": "2026-12-03T12:56:41+00:00",
-    "age_days_at_last_seen": 3.42,
-    "last_seen_utc": "2026-12-06T23:01:29.416951+00:00",
+    "age_days_at_last_seen": 3.64,
+    "last_seen_utc": "2026-12-07T04:13:47.534226+00:00",
     "boost_amount": 10.0,
     "boost_total_amount": 10.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 9.39e-06,
-    "market_cap": 9371.0,
-    "liquidity_usd": 5388.21,
+    "price_usd": 9.975e-06,
+    "market_cap": 9955.0,
+    "liquidity_usd": 5616.6,
     "dexscreener_url": "https://dexscreener.com/solana/guyefj3bfbfrl8edzhqevr2hsk6vqr7k84tw3pperb5u",
     "rugcheck_url": "https://rugcheck.xyz/tokens/BPdGcPUifTceGDjobvzZwEqE9x7AZW1ovBNioh4Mpump",
     "added_at_utc": "2026-12-06T23:01:29.416951+00:00",
+    "sources": [
+      "dexscreener"
+    ]
+  },
+  "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump": {
+    "token_address": "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump",
+    "symbol": "DUCK",
+    "name": "Rubber Duck",
+    "pair_address": "GDbZQt72uqyk4kDGzVm4oifs9anQzah7zXnqoYxtJZ23",
+    "launched_at_utc": "2026-11-30T05:08:42+00:00",
+    "age_days_at_last_seen": 6.96,
+    "last_seen_utc": "2026-12-07T04:13:47.534226+00:00",
+    "boost_amount": 50.0,
+    "boost_total_amount": 50.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 2.804e-05,
+    "market_cap": 26291.0,
+    "liquidity_usd": 11492.89,
+    "dexscreener_url": "https://dexscreener.com/solana/gdbzqt72uqyk4kdgzvm4oifs9anqzah7zxnqoyxtjz23",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump",
+    "added_at_utc": "2026-12-07T04:13:47.534226+00:00",
     "sources": [
       "dexscreener"
     ]
