@@ -7627,9 +7627,9 @@
     "name": "Jimmy Rustles",
     "pair_address": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
     "launched_at_utc": "2026-11-23T21:11:11+00:00",
-    "age_days_at_last_seen": 13.29,
-    "last_seen_utc": "2026-12-07T04:13:47.305815+00:00",
-    "last_rank": 12,
+    "age_days_at_last_seen": 13.76,
+    "last_seen_utc": "2026-12-07T15:25:22.717050+00:00",
+    "last_rank": 9,
     "price_usd": 0.0002384,
     "market_cap": 222662.0,
     "liquidity_usd": 47595.31,
@@ -8495,11 +8495,11 @@
     "pair_address": "6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby",
     "launched_at_utc": "2026-12-04T05:32:38+00:00",
     "age_days_at_last_seen": 2.95,
-    "last_seen_utc": "2026-12-07T04:13:47.534226+00:00",
+    "last_seen_utc": "2026-12-07T15:25:22.902562+00:00",
     "last_rank": 7,
-    "price_usd": 0.0001191,
-    "market_cap": 119045.0,
-    "liquidity_usd": 28468.39,
+    "price_usd": 0.0001382,
+    "market_cap": 138108.0,
+    "liquidity_usd": 30976.26,
     "dexscreener_url": "https://dexscreener.com/solana/6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby",
     "rugcheck_url": "https://rugcheck.xyz/tokens/4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
     "added_at_utc": "2026-12-05T09:26:52.169224+00:00",
@@ -8690,6 +8690,46 @@
     "rugcheck_url": "https://rugcheck.xyz/tokens/DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump",
     "added_at_utc": "2026-12-07T04:13:47.305815+00:00",
     "first_seen_rank": 17,
+    "sources": [
+      "geckoterminal"
+    ]
+  },
+  "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": {
+    "token_address": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
+    "symbol": "Blip",
+    "name": "Blip",
+    "pair_address": "2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c",
+    "launched_at_utc": "2026-12-06T12:26:44+00:00",
+    "age_days_at_last_seen": 1.12,
+    "last_seen_utc": "2026-12-07T15:25:22.717050+00:00",
+    "last_rank": 1,
+    "price_usd": 0.0004580271574560888,
+    "market_cap": 458027.1575,
+    "liquidity_usd": 62827.5958,
+    "dexscreener_url": "https://dexscreener.com/solana/2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
+    "added_at_utc": "2026-12-07T15:25:22.717050+00:00",
+    "first_seen_rank": 1,
+    "sources": [
+      "geckoterminal"
+    ]
+  },
+  "DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy": {
+    "token_address": "DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy",
+    "symbol": "MINT",
+    "name": "Mint Desk",
+    "pair_address": "A3BXHzvtY6KguMWPDSAtSMckEietRnGPBGYKYdbqt98f",
+    "launched_at_utc": "2026-12-06T10:56:45+00:00",
+    "age_days_at_last_seen": 1.19,
+    "last_seen_utc": "2026-12-07T15:25:22.717050+00:00",
+    "last_rank": 13,
+    "price_usd": 0.00012041021330438164,
+    "market_cap": 115626.937291021,
+    "liquidity_usd": 22479.5894,
+    "dexscreener_url": "https://dexscreener.com/solana/A3BXHzvtY6KguMWPDSAtSMckEietRnGPBGYKYdbqt98f",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy",
+    "added_at_utc": "2026-12-07T15:25:22.717050+00:00",
+    "first_seen_rank": 13,
     "sources": [
       "geckoterminal"
     ]
@@ -23830,17 +23870,17 @@
     "name": "HOSTPAY",
     "pair_address": "DLLmWjmFYRZmBwSbniwtfDkrpkG5RL1GSnXAXyoEK9JD",
     "launched_at_utc": "2026-12-04T12:34:57+00:00",
-    "age_days_at_last_seen": 2.44,
-    "last_seen_utc": "2026-12-06T23:01:29.416951+00:00",
+    "age_days_at_last_seen": 3.12,
+    "last_seen_utc": "2026-12-07T15:25:22.902562+00:00",
     "boost_amount": 10.0,
     "boost_total_amount": 10.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 2.702e-05,
-    "market_cap": 26984.0,
-    "liquidity_usd": 9718.18,
+    "price_usd": 3.169e-05,
+    "market_cap": 31642.0,
+    "liquidity_usd": 10644.89,
     "dexscreener_url": "https://dexscreener.com/solana/dllmwjmfyrzmbwsbniwtfdkrpkg5rl1gsnxaxyoek9jd",
     "rugcheck_url": "https://rugcheck.xyz/tokens/ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY",
     "added_at_utc": "2026-11-28T10:19:38.933846+00:00",
@@ -24304,17 +24344,17 @@
     "name": "Chadmas",
     "pair_address": "4xhLMdWLPbwpjRhrCxz2XhjGzWMTFtqNzQNLPKYVRahX",
     "launched_at_utc": "2026-11-30T06:34:25+00:00",
-    "age_days_at_last_seen": 2.44,
-    "last_seen_utc": "2026-12-02T17:10:29.898260+00:00",
+    "age_days_at_last_seen": 7.37,
+    "last_seen_utc": "2026-12-07T15:25:22.902562+00:00",
     "boost_amount": 10.0,
     "boost_total_amount": 10.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 0.0002142,
-    "market_cap": 214260.0,
-    "liquidity_usd": 32223.31,
+    "price_usd": 0.0002572,
+    "market_cap": 257268.0,
+    "liquidity_usd": 32844.48,
     "dexscreener_url": "https://dexscreener.com/solana/4xhlmdwlpbwpjrhrcxz2xhjgzwmtftqnzqnlpkyvrahx",
     "rugcheck_url": "https://rugcheck.xyz/tokens/ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump",
     "added_at_utc": "2026-12-01T21:52:15.959811+00:00",
@@ -24954,16 +24994,16 @@
     "name": "Bobo the Bear",
     "pair_address": "HbXZeyGRby7Z88VSYkjX5B6S6JDh7pS6ABx4gyJ4y922",
     "launched_at_utc": "2026-12-05T12:31:24+00:00",
-    "age_days_at_last_seen": 1.18,
-    "last_seen_utc": "2026-12-06T16:46:46.582132+00:00",
+    "age_days_at_last_seen": 2.12,
+    "last_seen_utc": "2026-12-07T15:25:22.902562+00:00",
     "boost_amount": 10.0,
     "boost_total_amount": 10.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 1.766e-05,
-    "market_cap": 17665.65,
+    "price_usd": 2.128e-05,
+    "market_cap": 21280.92,
     "liquidity_usd": null,
     "dexscreener_url": "https://dexscreener.com/solana/hbxzeygrby7z88vsykjx5b6s6jdh7ps6abx4gyj4y922",
     "rugcheck_url": "https://rugcheck.xyz/tokens/7pYXZoSNhNauk7dj3xfeimnkf7bponBh9eB3NNupump",
@@ -25088,6 +25128,102 @@
     "dexscreener_url": "https://dexscreener.com/solana/gdbzqt72uqyk4kdgzvm4oifs9anqzah7zxnqoyxtjz23",
     "rugcheck_url": "https://rugcheck.xyz/tokens/7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump",
     "added_at_utc": "2026-12-07T04:13:47.534226+00:00",
+    "sources": [
+      "dexscreener"
+    ]
+  },
+  "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump": {
+    "token_address": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
+    "symbol": "Suzy",
+    "name": "หมูชาซู",
+    "pair_address": "8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
+    "launched_at_utc": "2026-12-04T12:30:50+00:00",
+    "age_days_at_last_seen": 3.12,
+    "last_seen_utc": "2026-12-07T15:25:22.902562+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 0.0004486,
+    "market_cap": 448618.0,
+    "liquidity_usd": 50011.46,
+    "dexscreener_url": "https://dexscreener.com/solana/8j8pni7n269rfdxzywzkdqgdt24tfrz38lbu38oktwwq",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
+    "added_at_utc": "2026-12-07T15:25:22.902562+00:00",
+    "sources": [
+      "dexscreener"
+    ]
+  },
+  "5MWcyCehoh8FurgnPq1vg1FNBamLJWfknSJ1acLMpump": {
+    "token_address": "5MWcyCehoh8FurgnPq1vg1FNBamLJWfknSJ1acLMpump",
+    "symbol": "wifmas",
+    "name": "wifmas",
+    "pair_address": "2pqYbjFVZE8yz9hQWLvZAkjLyUGimiQnhZLBsDgYdEyZ",
+    "launched_at_utc": "2026-12-06T07:42:11+00:00",
+    "age_days_at_last_seen": 1.32,
+    "last_seen_utc": "2026-12-07T15:25:22.902562+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 2.559e-06,
+    "market_cap": 2560.0,
+    "liquidity_usd": 2255.99,
+    "dexscreener_url": "https://dexscreener.com/solana/2pqybjfvze8yz9hqwlvzakjlyugimiqnhzlbsdgydeyz",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/5MWcyCehoh8FurgnPq1vg1FNBamLJWfknSJ1acLMpump",
+    "added_at_utc": "2026-12-07T15:25:22.902562+00:00",
+    "sources": [
+      "dexscreener"
+    ]
+  },
+  "2GqU5XmeXxkkAUWNFYGJSsj9vWup3bybVmRCNz13pump": {
+    "token_address": "2GqU5XmeXxkkAUWNFYGJSsj9vWup3bybVmRCNz13pump",
+    "symbol": "KTYPRN",
+    "name": "Kitty Porn",
+    "pair_address": "2YymKJ58ybHNYiY7yjBRPuKiRGi8DxFTmDaXXxaBmLNf",
+    "launched_at_utc": "2026-12-04T08:13:55+00:00",
+    "age_days_at_last_seen": 3.3,
+    "last_seen_utc": "2026-12-07T15:25:22.902562+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 7.044e-06,
+    "market_cap": 7044.0,
+    "liquidity_usd": 524.7,
+    "dexscreener_url": "https://dexscreener.com/solana/2yymkj58ybhnyiy7yjbrpukirgi8dxftmdaxxxabmlnf",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/2GqU5XmeXxkkAUWNFYGJSsj9vWup3bybVmRCNz13pump",
+    "added_at_utc": "2026-12-07T15:25:22.902562+00:00",
+    "sources": [
+      "dexscreener"
+    ]
+  },
+  "FDb8yi6J2kwJjj6SCwNDxLAcvhUn1VSqkMAMeXnGpump": {
+    "token_address": "FDb8yi6J2kwJjj6SCwNDxLAcvhUn1VSqkMAMeXnGpump",
+    "symbol": "GIFTMAS",
+    "name": "Giftmas",
+    "pair_address": "7FmcvTN37bKnA9uwn9YGbz3HwxQE5SGk6Bane2RXc7eF",
+    "launched_at_utc": "2026-12-04T01:43:02+00:00",
+    "age_days_at_last_seen": 3.57,
+    "last_seen_utc": "2026-12-07T15:25:22.902562+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 4.808e-05,
+    "market_cap": 48058.0,
+    "liquidity_usd": 13991.59,
+    "dexscreener_url": "https://dexscreener.com/solana/7fmcvtn37bkna9uwn9ygbz3hwxqe5sgk6bane2rxc7ef",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/FDb8yi6J2kwJjj6SCwNDxLAcvhUn1VSqkMAMeXnGpump",
+    "added_at_utc": "2026-12-07T15:25:22.902562+00:00",
     "sources": [
       "dexscreener"
     ]
