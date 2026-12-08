@@ -8700,12 +8700,12 @@
     "name": "Blip",
     "pair_address": "2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c",
     "launched_at_utc": "2026-12-06T12:26:44+00:00",
-    "age_days_at_last_seen": 1.12,
-    "last_seen_utc": "2026-12-07T15:25:22.717050+00:00",
+    "age_days_at_last_seen": 1.67,
+    "last_seen_utc": "2026-12-08T04:31:21.557820+00:00",
     "last_rank": 1,
-    "price_usd": 0.0004580271574560888,
-    "market_cap": 458027.1575,
-    "liquidity_usd": 62827.5958,
+    "price_usd": 0.0002734443659108005,
+    "market_cap": 255278.636520324,
+    "liquidity_usd": 49080.5815,
     "dexscreener_url": "https://dexscreener.com/solana/2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c",
     "rugcheck_url": "https://rugcheck.xyz/tokens/2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
     "added_at_utc": "2026-12-07T15:25:22.717050+00:00",
@@ -8733,6 +8733,89 @@
     "sources": [
       "geckoterminal"
     ]
+  },
+  "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump": {
+    "token_address": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump",
+    "symbol": "QBTC",
+    "name": "QUANTUM SAFE BITCOIN",
+    "pair_address": "8XCYgR5xjribxgmvmLeGD6xtKXwLHfVE9A9bYcJSQUHa",
+    "launched_at_utc": "2026-12-06T16:47:42+00:00",
+    "age_days_at_last_seen": 1.49,
+    "last_seen_utc": "2026-12-08T04:31:21.557820+00:00",
+    "last_rank": 3,
+    "price_usd": 4.6378052945657504e-05,
+    "market_cap": 46439.98371031,
+    "liquidity_usd": 13455.9723,
+    "dexscreener_url": "https://dexscreener.com/solana/8XCYgR5xjribxgmvmLeGD6xtKXwLHfVE9A9bYcJSQUHa",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump",
+    "added_at_utc": "2026-12-08T04:31:21.557820+00:00",
+    "first_seen_rank": 3,
+    "sources": [
+      "geckoterminal"
+    ]
+  },
+  "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH": {
+    "token_address": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH",
+    "symbol": "BITCOINER",
+    "name": "Bitcoiner",
+    "pair_address": "GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn",
+    "launched_at_utc": "2026-12-07T01:03:45+00:00",
+    "age_days_at_last_seen": 1.14,
+    "last_seen_utc": "2026-12-08T04:31:21.557820+00:00",
+    "last_rank": 6,
+    "price_usd": 0.00013004339375460926,
+    "market_cap": 129241.042661456,
+    "liquidity_usd": 33705.0038,
+    "dexscreener_url": "https://dexscreener.com/solana/GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH",
+    "added_at_utc": "2026-12-08T04:31:21.557820+00:00",
+    "first_seen_rank": 6,
+    "sources": [
+      "geckoterminal"
+    ]
+  },
+  "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump": {
+    "token_address": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump",
+    "symbol": "LAURA",
+    "name": "Forever Laura",
+    "pair_address": "bFFhKc4dHsiBBzgC4NkGWoWvmTQBJkq2NXTFS73PAHN",
+    "launched_at_utc": "2026-12-07T00:45:46+00:00",
+    "age_days_at_last_seen": 1.16,
+    "last_seen_utc": "2026-12-08T04:31:21.557820+00:00",
+    "last_rank": 11,
+    "price_usd": 3.627802283317619e-06,
+    "market_cap": 3622.7535622974,
+    "liquidity_usd": 3158.0085,
+    "dexscreener_url": "https://dexscreener.com/solana/bFFhKc4dHsiBBzgC4NkGWoWvmTQBJkq2NXTFS73PAHN",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump",
+    "added_at_utc": "2026-12-08T04:31:21.557820+00:00",
+    "first_seen_rank": 11,
+    "sources": [
+      "geckoterminal"
+    ]
+  },
+  "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump": {
+    "token_address": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
+    "symbol": "Suzy",
+    "name": "หมูชาซู",
+    "pair_address": "8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
+    "launched_at_utc": "2026-12-04T12:30:50+00:00",
+    "age_days_at_last_seen": 3.67,
+    "last_seen_utc": "2026-12-08T04:31:21.557820+00:00",
+    "last_rank": 14,
+    "price_usd": 0.0004486,
+    "market_cap": 448618.0,
+    "liquidity_usd": 50011.46,
+    "dexscreener_url": "https://dexscreener.com/solana/8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
+    "added_at_utc": "2026-12-07T15:25:22.902562+00:00",
+    "first_seen_rank": 14,
+    "sources": [
+      "geckoterminal",
+      "dexscreener"
+    ],
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0
   },
   "H9JwarQSuFk4q6ekuMpig4CkJyv7NtSRQ8BbCsmapump": {
     "token_address": "H9JwarQSuFk4q6ekuMpig4CkJyv7NtSRQ8BbCsmapump",
@@ -24922,17 +25005,17 @@
     "name": "Lucy",
     "pair_address": "9oWeideRd9yfyCfXQ5pcS6JSiMFoz9DwncLGC475ESEV",
     "launched_at_utc": "2026-12-04T10:59:09+00:00",
-    "age_days_at_last_seen": 1.56,
-    "last_seen_utc": "2026-12-06T00:22:39.965901+00:00",
+    "age_days_at_last_seen": 3.73,
+    "last_seen_utc": "2026-12-08T04:31:21.784221+00:00",
     "boost_amount": 10.0,
     "boost_total_amount": 10.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 4.654e-05,
-    "market_cap": 46550.0,
-    "liquidity_usd": 13677.2,
+    "price_usd": 5.794e-05,
+    "market_cap": 57943.0,
+    "liquidity_usd": 16075.69,
     "dexscreener_url": "https://dexscreener.com/solana/9oweiderd9yfycfxq5pcs6jsimfoz9dwnclgc475esev",
     "rugcheck_url": "https://rugcheck.xyz/tokens/J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump",
     "added_at_utc": "2026-12-06T00:22:39.965901+00:00",
@@ -25132,30 +25215,6 @@
       "dexscreener"
     ]
   },
-  "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump": {
-    "token_address": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
-    "symbol": "Suzy",
-    "name": "หมูชาซู",
-    "pair_address": "8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
-    "launched_at_utc": "2026-12-04T12:30:50+00:00",
-    "age_days_at_last_seen": 3.12,
-    "last_seen_utc": "2026-12-07T15:25:22.902562+00:00",
-    "boost_amount": 10.0,
-    "boost_total_amount": 10.0,
-    "boost_sources": [
-      "latest-boosted",
-      "top-boosted"
-    ],
-    "price_usd": 0.0004486,
-    "market_cap": 448618.0,
-    "liquidity_usd": 50011.46,
-    "dexscreener_url": "https://dexscreener.com/solana/8j8pni7n269rfdxzywzkdqgdt24tfrz38lbu38oktwwq",
-    "rugcheck_url": "https://rugcheck.xyz/tokens/HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
-    "added_at_utc": "2026-12-07T15:25:22.902562+00:00",
-    "sources": [
-      "dexscreener"
-    ]
-  },
   "5MWcyCehoh8FurgnPq1vg1FNBamLJWfknSJ1acLMpump": {
     "token_address": "5MWcyCehoh8FurgnPq1vg1FNBamLJWfknSJ1acLMpump",
     "symbol": "wifmas",
@@ -25224,6 +25283,126 @@
     "dexscreener_url": "https://dexscreener.com/solana/7fmcvtn37bkna9uwn9ygbz3hwxqe5sgk6bane2rxc7ef",
     "rugcheck_url": "https://rugcheck.xyz/tokens/FDb8yi6J2kwJjj6SCwNDxLAcvhUn1VSqkMAMeXnGpump",
     "added_at_utc": "2026-12-07T15:25:22.902562+00:00",
+    "sources": [
+      "dexscreener"
+    ]
+  },
+  "H6KCCXnyAS4yHfwmF2trkHb68BsY2zvwZcaEApbgpump": {
+    "token_address": "H6KCCXnyAS4yHfwmF2trkHb68BsY2zvwZcaEApbgpump",
+    "symbol": "CALLIT",
+    "name": "CALL IT NOW",
+    "pair_address": "FJZu7VVngAwKndBb6RvZRrVC2F3vctYoh9oi1WCeGH5q",
+    "launched_at_utc": "2026-12-03T02:45:30+00:00",
+    "age_days_at_last_seen": 5.07,
+    "last_seen_utc": "2026-12-08T04:31:21.784221+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 6.173e-06,
+    "market_cap": 6173.99,
+    "liquidity_usd": null,
+    "dexscreener_url": "https://dexscreener.com/solana/fjzu7vvngawkndbb6rvzrrvc2f3vctyoh9oi1wcegh5q",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/H6KCCXnyAS4yHfwmF2trkHb68BsY2zvwZcaEApbgpump",
+    "added_at_utc": "2026-12-08T04:31:21.784221+00:00",
+    "sources": [
+      "dexscreener"
+    ]
+  },
+  "CR7qZaHhkUgNF5hi6is2mbNFRg5AiunGeF4NVcxdpump": {
+    "token_address": "CR7qZaHhkUgNF5hi6is2mbNFRg5AiunGeF4NVcxdpump",
+    "symbol": "$BROKE",
+    "name": "Broke Santa",
+    "pair_address": "E8Fkpe2eMhCsEV8KpxdAAz9E7ae18mH5bPmMNjgfDnst",
+    "launched_at_utc": "2026-12-01T20:58:15+00:00",
+    "age_days_at_last_seen": 6.31,
+    "last_seen_utc": "2026-12-08T04:31:21.784221+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 3.05e-05,
+    "market_cap": 30507.0,
+    "liquidity_usd": 10352.49,
+    "dexscreener_url": "https://dexscreener.com/solana/e8fkpe2emhcsev8kpxdaaz9e7ae18mh5bpmmnjgfdnst",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/CR7qZaHhkUgNF5hi6is2mbNFRg5AiunGeF4NVcxdpump",
+    "added_at_utc": "2026-12-08T04:31:21.784221+00:00",
+    "sources": [
+      "dexscreener"
+    ]
+  },
+  "YbUfKwCgtrMnUSNA1B4opLo85E4xAwWzzMZLhLHpump": {
+    "token_address": "YbUfKwCgtrMnUSNA1B4opLo85E4xAwWzzMZLhLHpump",
+    "symbol": "BOC",
+    "name": "Bull OnChain",
+    "pair_address": "2XaUBXp61EQfYve1zF6ksHGBVskeDsKMcxJyAPN5gbwW",
+    "launched_at_utc": "2026-12-05T17:11:32+00:00",
+    "age_days_at_last_seen": 2.47,
+    "last_seen_utc": "2026-12-08T04:31:21.784221+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 2.904e-06,
+    "market_cap": 2904.35,
+    "liquidity_usd": null,
+    "dexscreener_url": "https://dexscreener.com/solana/2xaubxp61eqfyve1zf6kshgbvskedskmcxjyapn5gbww",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/YbUfKwCgtrMnUSNA1B4opLo85E4xAwWzzMZLhLHpump",
+    "added_at_utc": "2026-12-08T04:31:21.784221+00:00",
+    "sources": [
+      "dexscreener"
+    ]
+  },
+  "FL5YCLMoDVeA92FdanbvJRUJNzU9n7qVEezbngWDpump": {
+    "token_address": "FL5YCLMoDVeA92FdanbvJRUJNzU9n7qVEezbngWDpump",
+    "symbol": "LOR",
+    "name": "Left or Right",
+    "pair_address": "J4dTKgmzvbhSzUFoALQhpuWXK8vYpPQBzh3Lf179f3vq",
+    "launched_at_utc": "2026-12-05T18:31:47+00:00",
+    "age_days_at_last_seen": 2.42,
+    "last_seen_utc": "2026-12-08T04:31:21.784221+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 9.511e-05,
+    "market_cap": 95001.0,
+    "liquidity_usd": 19066.5,
+    "dexscreener_url": "https://dexscreener.com/solana/j4dtkgmzvbhszufoalqhpuwxk8vyppqbzh3lf179f3vq",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/FL5YCLMoDVeA92FdanbvJRUJNzU9n7qVEezbngWDpump",
+    "added_at_utc": "2026-12-08T04:31:21.784221+00:00",
+    "sources": [
+      "dexscreener"
+    ]
+  },
+  "3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump": {
+    "token_address": "3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump",
+    "symbol": "TERELAC",
+    "name": "TERELAC",
+    "pair_address": "AWJegG1YP3doSymDNsTWfXj8pRwWCuzU2eFTobzzWHsz",
+    "launched_at_utc": "2026-12-07T03:38:24+00:00",
+    "age_days_at_last_seen": 1.04,
+    "last_seen_utc": "2026-12-08T04:31:21.784221+00:00",
+    "boost_amount": 100.0,
+    "boost_total_amount": 100.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 2.504e-06,
+    "market_cap": 2505.0,
+    "liquidity_usd": 2533.1,
+    "dexscreener_url": "https://dexscreener.com/solana/awjegg1yp3dosymdnstwfxj8prwwcuzu2eftobzzwhsz",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump",
+    "added_at_utc": "2026-12-08T04:31:21.784221+00:00",
     "sources": [
       "dexscreener"
     ]
