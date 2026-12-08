@@ -16610,17 +16610,17 @@
     "name": "Lucy",
     "pair_address": "9oWeideRd9yfyCfXQ5pcS6JSiMFoz9DwncLGC475ESEV",
     "launched_at_utc": "2026-12-04T10:59:09+00:00",
-    "age_days_at_last_seen": 3.73,
-    "last_seen_utc": "2026-12-08T04:31:21.784221+00:00",
+    "age_days_at_last_seen": 4.21,
+    "last_seen_utc": "2026-12-08T15:55:46.143325+00:00",
     "boost_amount": 10.0,
     "boost_total_amount": 10.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 5.794e-05,
-    "market_cap": 57943.0,
-    "liquidity_usd": 16075.69,
+    "price_usd": 5.604e-05,
+    "market_cap": 56044.0,
+    "liquidity_usd": 15793.97,
     "dexscreener_url": "https://dexscreener.com/solana/9oweiderd9yfycfxq5pcs6jsimfoz9dwnclgc475esev",
     "rugcheck_url": "https://rugcheck.xyz/tokens/J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump",
     "added_at_utc": "2026-12-06T00:22:39.965901+00:00"
@@ -17023,5 +17023,68 @@
     "dexscreener_url": "https://dexscreener.com/solana/awjegg1yp3dosymdnstwfxj8prwwcuzu2eftobzzwhsz",
     "rugcheck_url": "https://rugcheck.xyz/tokens/3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump",
     "added_at_utc": "2026-12-08T04:31:21.784221+00:00"
+  },
+  "9Mgo8Z75s7cAfDtbhJbr2V7ibr3ProxtHVyXjT4n7U3Q": {
+    "token_address": "9Mgo8Z75s7cAfDtbhJbr2V7ibr3ProxtHVyXjT4n7U3Q",
+    "symbol": "DUDU",
+    "name": "DuDu",
+    "pair_address": "47UHqxBJUnqRhAEq3ozzp54Njk3rfJF9jMHZbLZwH3Fw",
+    "launched_at_utc": "2026-12-07T12:32:16+00:00",
+    "age_days_at_last_seen": 1.14,
+    "last_seen_utc": "2026-12-08T15:55:46.143325+00:00",
+    "boost_amount": 30.0,
+    "boost_total_amount": 30.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 4.348e-06,
+    "market_cap": 43047.0,
+    "liquidity_usd": 15509.6,
+    "dexscreener_url": "https://dexscreener.com/solana/47uhqxbjunqrhaeq3ozzp54njk3rfjf9jmhzblzwh3fw",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/9Mgo8Z75s7cAfDtbhJbr2V7ibr3ProxtHVyXjT4n7U3Q",
+    "added_at_utc": "2026-12-08T15:55:46.143325+00:00"
+  },
+  "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump": {
+    "token_address": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump",
+    "symbol": "SATINU",
+    "name": "Satoshi Inu",
+    "pair_address": "EqPDoXhYAgtupSPYUXnGxWyiGNKH1ZiFCVqCDJvQjH9k",
+    "launched_at_utc": "2026-12-07T04:47:44+00:00",
+    "age_days_at_last_seen": 1.46,
+    "last_seen_utc": "2026-12-08T15:55:46.143325+00:00",
+    "boost_amount": 30.0,
+    "boost_total_amount": 30.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 0.0003486,
+    "market_cap": 348660.0,
+    "liquidity_usd": 41859.61,
+    "dexscreener_url": "https://dexscreener.com/solana/eqpdoxhyagtupspyuxngxwyignkh1zifcvqcdjvqjh9k",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump",
+    "added_at_utc": "2026-12-08T15:55:46.143325+00:00"
+  },
+  "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5": {
+    "token_address": "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5",
+    "symbol": "TENDIES",
+    "name": "Tendies.today",
+    "pair_address": "7zgFCRquMiYRm4dNQdTMhPTUc7PZQZT4juRciHRpYG4E",
+    "launched_at_utc": "2026-12-04T15:09:19+00:00",
+    "age_days_at_last_seen": 4.03,
+    "last_seen_utc": "2026-12-08T15:55:46.143325+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 0.0001519,
+    "market_cap": 151918.0,
+    "liquidity_usd": 24717.15,
+    "dexscreener_url": "https://dexscreener.com/solana/7zgfcrqumiyrm4dnqdtmhptuc7pzqzt4jurcihrpyg4e",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5",
+    "added_at_utc": "2026-12-08T15:55:46.143325+00:00"
   }
 }
