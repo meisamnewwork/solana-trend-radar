@@ -15400,17 +15400,17 @@
     "name": "Wizard Cat",
     "pair_address": "3NNdU4sniU59ZoPc1JeBZ2SPDxCxzeA5ffG5NwKzdach",
     "launched_at_utc": "2026-11-24T19:52:07+00:00",
-    "age_days_at_last_seen": 5.07,
-    "last_seen_utc": "2026-11-29T21:36:54.683850+00:00",
+    "age_days_at_last_seen": 14.24,
+    "last_seen_utc": "2026-12-09T01:36:37.282454+00:00",
     "boost_amount": 10.0,
     "boost_total_amount": 10.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 3.17e-05,
-    "market_cap": 30067.0,
-    "liquidity_usd": 12074.5,
+    "price_usd": 3.57e-05,
+    "market_cap": 33858.0,
+    "liquidity_usd": 11995.8,
     "dexscreener_url": "https://dexscreener.com/solana/3nndu4sniu59zopc1jebz2spdxcxzea5ffg5nwkzdach",
     "rugcheck_url": "https://rugcheck.xyz/tokens/6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump",
     "added_at_utc": "2026-11-27T10:26:33.151438+00:00"
@@ -16273,17 +16273,17 @@
     "name": "2027",
     "pair_address": "8qdwTmEjzD89tCH51APoQz4mTHKWBxkVNBsne9D1yx7e",
     "launched_at_utc": "2026-12-02T18:20:18+00:00",
-    "age_days_at_last_seen": 2.29,
-    "last_seen_utc": "2026-12-05T01:22:30.799181+00:00",
+    "age_days_at_last_seen": 6.3,
+    "last_seen_utc": "2026-12-09T01:36:37.282454+00:00",
     "boost_amount": 10.0,
     "boost_total_amount": 10.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 6.864e-05,
-    "market_cap": 68499.0,
-    "liquidity_usd": 16141.11,
+    "price_usd": 0.0001394,
+    "market_cap": 139121.0,
+    "liquidity_usd": 24435.74,
     "dexscreener_url": "https://dexscreener.com/solana/8qdwtmejzd89tch51apoqz4mthkwbxkvnbsne9d1yx7e",
     "rugcheck_url": "https://rugcheck.xyz/tokens/E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1",
     "added_at_utc": "2026-12-03T18:48:22.019787+00:00"
@@ -16610,17 +16610,17 @@
     "name": "Lucy",
     "pair_address": "9oWeideRd9yfyCfXQ5pcS6JSiMFoz9DwncLGC475ESEV",
     "launched_at_utc": "2026-12-04T10:59:09+00:00",
-    "age_days_at_last_seen": 4.21,
-    "last_seen_utc": "2026-12-08T15:55:46.143325+00:00",
+    "age_days_at_last_seen": 4.61,
+    "last_seen_utc": "2026-12-09T01:36:37.282454+00:00",
     "boost_amount": 10.0,
     "boost_total_amount": 10.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 5.604e-05,
-    "market_cap": 56044.0,
-    "liquidity_usd": 15793.97,
+    "price_usd": 4.164e-05,
+    "market_cap": 41640.0,
+    "liquidity_usd": 13604.18,
     "dexscreener_url": "https://dexscreener.com/solana/9oweiderd9yfycfxq5pcs6jsimfoz9dwnclgc475esev",
     "rugcheck_url": "https://rugcheck.xyz/tokens/J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump",
     "added_at_utc": "2026-12-06T00:22:39.965901+00:00"
@@ -16925,16 +16925,16 @@
     "name": "CALL IT NOW",
     "pair_address": "FJZu7VVngAwKndBb6RvZRrVC2F3vctYoh9oi1WCeGH5q",
     "launched_at_utc": "2026-12-03T02:45:30+00:00",
-    "age_days_at_last_seen": 5.07,
-    "last_seen_utc": "2026-12-08T04:31:21.784221+00:00",
+    "age_days_at_last_seen": 5.95,
+    "last_seen_utc": "2026-12-09T01:36:37.282454+00:00",
     "boost_amount": 10.0,
     "boost_total_amount": 10.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 6.173e-06,
-    "market_cap": 6173.99,
+    "price_usd": 6.624e-06,
+    "market_cap": 6624.95,
     "liquidity_usd": null,
     "dexscreener_url": "https://dexscreener.com/solana/fjzu7vvngawkndbb6rvzrrvc2f3vctyoh9oi1wcegh5q",
     "rugcheck_url": "https://rugcheck.xyz/tokens/H6KCCXnyAS4yHfwmF2trkHb68BsY2zvwZcaEApbgpump",
@@ -17086,5 +17086,47 @@
     "dexscreener_url": "https://dexscreener.com/solana/7zgfcrqumiyrm4dnqdtmhptuc7pzqzt4jurcihrpyg4e",
     "rugcheck_url": "https://rugcheck.xyz/tokens/7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5",
     "added_at_utc": "2026-12-08T15:55:46.143325+00:00"
+  },
+  "XMASVt5dN7SS9rLzCxDaGdED9BwR2c6U8V6BvsQKeG9": {
+    "token_address": "XMASVt5dN7SS9rLzCxDaGdED9BwR2c6U8V6BvsQKeG9",
+    "symbol": "RUDOLPH",
+    "name": "Rudolph's Revenge",
+    "pair_address": "EGEuesshHGt28zERjA9Mf6tHRKMpQAQv8WTwtfbuXZh5",
+    "launched_at_utc": "2026-12-04T20:59:15+00:00",
+    "age_days_at_last_seen": 4.19,
+    "last_seen_utc": "2026-12-09T01:36:37.282454+00:00",
+    "boost_amount": 30.0,
+    "boost_total_amount": 30.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 5.061e-05,
+    "market_cap": 50618.0,
+    "liquidity_usd": 13683.72,
+    "dexscreener_url": "https://dexscreener.com/solana/egeuesshhgt28zerja9mf6thrkmpqaqv8wtwtfbuxzh5",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/XMASVt5dN7SS9rLzCxDaGdED9BwR2c6U8V6BvsQKeG9",
+    "added_at_utc": "2026-12-09T01:36:37.282454+00:00"
+  },
+  "DYCb8ZXzTntichsHsZ9XrqCgGC9KmEFTrmFsTjrypump": {
+    "token_address": "DYCb8ZXzTntichsHsZ9XrqCgGC9KmEFTrmFsTjrypump",
+    "symbol": "$BLACKCAT",
+    "name": "BLACK CAT",
+    "pair_address": "E9ThTrc7jsmfxYgzTeoF6pAswnF11BF3y8U6m7Y2e4kq",
+    "launched_at_utc": "2026-12-07T20:57:07+00:00",
+    "age_days_at_last_seen": 1.19,
+    "last_seen_utc": "2026-12-09T01:36:37.282454+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 5.257e-06,
+    "market_cap": 5257.03,
+    "liquidity_usd": null,
+    "dexscreener_url": "https://dexscreener.com/solana/e9thtrc7jsmfxygzteof6paswnf11bf3y8u6m7y2e4kq",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/DYCb8ZXzTntichsHsZ9XrqCgGC9KmEFTrmFsTjrypump",
+    "added_at_utc": "2026-12-09T01:36:37.282454+00:00"
   }
 }
