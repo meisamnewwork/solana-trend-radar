@@ -17532,17 +17532,17 @@
     "name": "Justice For Poppy",
     "pair_address": "GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL",
     "launched_at_utc": "2026-12-07T15:25:48+00:00",
-    "age_days_at_last_seen": 4.5,
-    "last_seen_utc": "2026-12-12T03:25:14.477533+00:00",
+    "age_days_at_last_seen": 5.14,
+    "last_seen_utc": "2026-12-12T18:42:03.980697+00:00",
     "boost_amount": 10.0,
     "boost_total_amount": 10.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 0.0002285,
-    "market_cap": 228510.0,
-    "liquidity_usd": 38604.8,
+    "price_usd": 0.0001589,
+    "market_cap": 158953.0,
+    "liquidity_usd": 32286.78,
     "dexscreener_url": "https://dexscreener.com/solana/gr2fb1rpzx6xqwfex1tf3hnauckdhxvg21vqf2ynz5jl",
     "rugcheck_url": "https://rugcheck.xyz/tokens/6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
     "added_at_utc": "2026-12-11T10:15:08.085561+00:00"
@@ -17588,5 +17588,26 @@
     "dexscreener_url": "https://dexscreener.com/solana/3ciuuptepsi9zk6ovkttp56n1jg1f6pwbj9eyncbvzcj",
     "rugcheck_url": "https://rugcheck.xyz/tokens/3CLmMc19aDoFFXibwFZnLJTCdnbFwaYrEjwGr5zhpump",
     "added_at_utc": "2026-12-12T03:25:14.477533+00:00"
+  },
+  "A9ysh156UYKjLeCStTQRt8EmsArKhpER8MGvsnyDLHAX": {
+    "token_address": "A9ysh156UYKjLeCStTQRt8EmsArKhpER8MGvsnyDLHAX",
+    "symbol": "HAX",
+    "name": "HAX",
+    "pair_address": "215pDofrdgrySyonbKzwGjby7c5RtksDWr7tX5dsn6Nn",
+    "launched_at_utc": "2026-12-11T10:38:23+00:00",
+    "age_days_at_last_seen": 1.34,
+    "last_seen_utc": "2026-12-12T18:42:03.980697+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 1.365e-05,
+    "market_cap": 13308.38,
+    "liquidity_usd": null,
+    "dexscreener_url": "https://dexscreener.com/solana/215pdofrdgrysyonbkzwgjby7c5rtksdwr7tx5dsn6nn",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/A9ysh156UYKjLeCStTQRt8EmsArKhpER8MGvsnyDLHAX",
+    "added_at_utc": "2026-12-12T18:42:03.980697+00:00"
   }
 }
