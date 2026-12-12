@@ -16104,17 +16104,17 @@
     "name": "Chadmas",
     "pair_address": "4xhLMdWLPbwpjRhrCxz2XhjGzWMTFtqNzQNLPKYVRahX",
     "launched_at_utc": "2026-11-30T06:34:25+00:00",
-    "age_days_at_last_seen": 7.37,
-    "last_seen_utc": "2026-12-07T15:25:22.902562+00:00",
+    "age_days_at_last_seen": 11.87,
+    "last_seen_utc": "2026-12-12T03:25:14.477533+00:00",
     "boost_amount": 10.0,
     "boost_total_amount": 10.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 0.0002572,
-    "market_cap": 257268.0,
-    "liquidity_usd": 32844.48,
+    "price_usd": 0.0003917,
+    "market_cap": 391735.0,
+    "liquidity_usd": 40110.69,
     "dexscreener_url": "https://dexscreener.com/solana/4xhlmdwlpbwpjrhrcxz2xhjgzwmtftqnzqnlpkyvrahx",
     "rugcheck_url": "https://rugcheck.xyz/tokens/ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump",
     "added_at_utc": "2026-12-01T21:52:15.959811+00:00"
@@ -17532,19 +17532,61 @@
     "name": "Justice For Poppy",
     "pair_address": "GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL",
     "launched_at_utc": "2026-12-07T15:25:48+00:00",
-    "age_days_at_last_seen": 3.78,
-    "last_seen_utc": "2026-12-11T10:15:08.085561+00:00",
+    "age_days_at_last_seen": 4.5,
+    "last_seen_utc": "2026-12-12T03:25:14.477533+00:00",
     "boost_amount": 10.0,
     "boost_total_amount": 10.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 0.0004613,
-    "market_cap": 461387.0,
-    "liquidity_usd": 54803.75,
+    "price_usd": 0.0002285,
+    "market_cap": 228510.0,
+    "liquidity_usd": 38604.8,
     "dexscreener_url": "https://dexscreener.com/solana/gr2fb1rpzx6xqwfex1tf3hnauckdhxvg21vqf2ynz5jl",
     "rugcheck_url": "https://rugcheck.xyz/tokens/6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
     "added_at_utc": "2026-12-11T10:15:08.085561+00:00"
+  },
+  "DuKQid67JMBbwKciyLyb3mcGGsnXYYP5NaPWH5zb35ax": {
+    "token_address": "DuKQid67JMBbwKciyLyb3mcGGsnXYYP5NaPWH5zb35ax",
+    "symbol": "QLAWDE",
+    "name": "QUANTUM CLAWDE",
+    "pair_address": "HUrQEtRsoz8z6tAjE4fmfw1F37Z3fXNJkJwxv3NJD7jg",
+    "launched_at_utc": "2026-12-10T21:58:04+00:00",
+    "age_days_at_last_seen": 1.23,
+    "last_seen_utc": "2026-12-12T03:25:14.477533+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 3.658e-05,
+    "market_cap": 36589.0,
+    "liquidity_usd": 12435.1,
+    "dexscreener_url": "https://dexscreener.com/solana/hurqetrsoz8z6taje4fmfw1f37z3fxnjkjwxv3njd7jg",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/DuKQid67JMBbwKciyLyb3mcGGsnXYYP5NaPWH5zb35ax",
+    "added_at_utc": "2026-12-12T03:25:14.477533+00:00"
+  },
+  "3CLmMc19aDoFFXibwFZnLJTCdnbFwaYrEjwGr5zhpump": {
+    "token_address": "3CLmMc19aDoFFXibwFZnLJTCdnbFwaYrEjwGr5zhpump",
+    "symbol": "ICEAGE",
+    "name": "ICE AGE: BOILING POINT",
+    "pair_address": "3CiuuPTePsi9zk6oVkTTp56N1jg1f6pWbj9EyNCBVZcJ",
+    "launched_at_utc": "2026-12-08T05:51:42+00:00",
+    "age_days_at_last_seen": 3.9,
+    "last_seen_utc": "2026-12-12T03:25:14.477533+00:00",
+    "boost_amount": 30.0,
+    "boost_total_amount": 30.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 5.927e-06,
+    "market_cap": 5927.73,
+    "liquidity_usd": null,
+    "dexscreener_url": "https://dexscreener.com/solana/3ciuuptepsi9zk6ovkttp56n1jg1f6pwbj9eyncbvzcj",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/3CLmMc19aDoFFXibwFZnLJTCdnbFwaYrEjwGr5zhpump",
+    "added_at_utc": "2026-12-12T03:25:14.477533+00:00"
   }
 }
