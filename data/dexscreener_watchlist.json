@@ -17260,16 +17260,17 @@
     "name": "ZOGE",
     "pair_address": "uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye",
     "launched_at_utc": "2026-12-07T22:31:03+00:00",
-    "age_days_at_last_seen": 2.9,
-    "last_seen_utc": "2026-12-10T20:12:52.424130+00:00",
-    "boost_amount": null,
+    "age_days_at_last_seen": 6.03,
+    "last_seen_utc": "2026-12-13T23:11:20.552780+00:00",
+    "boost_amount": 100.0,
     "boost_total_amount": 100.0,
     "boost_sources": [
+      "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 0.0008359,
-    "market_cap": 835901.0,
-    "liquidity_usd": 60061.34,
+    "price_usd": 0.001283,
+    "market_cap": 1283001.0,
+    "liquidity_usd": 72476.93,
     "dexscreener_url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
     "rugcheck_url": "https://rugcheck.xyz/tokens/61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
     "added_at_utc": "2026-12-10T04:35:33.009975+00:00"
@@ -17693,5 +17694,26 @@
     "dexscreener_url": "https://dexscreener.com/solana/7mhs2vr9pib1jhawhuzuesntrvxmkwvrwyed9yvppd1k",
     "rugcheck_url": "https://rugcheck.xyz/tokens/24DAbYi94FaFHLHk4JQpD6oGpTRh1Gs6X3WBuRWQpump",
     "added_at_utc": "2026-12-13T07:44:44.688581+00:00"
+  },
+  "DPMfWCdn5LSP16jE7LDUUKtLS13ghTLFzzqfUk2LETCH": {
+    "token_address": "DPMfWCdn5LSP16jE7LDUUKtLS13ghTLFzzqfUk2LETCH",
+    "symbol": "YHCTE",
+    "name": "YHCTE",
+    "pair_address": "Aj9gN2jbJ3TbUWoBAB8LbXGy4VjSG4Wqvq7ZQ8dUiZUR",
+    "launched_at_utc": "2026-12-10T16:36:29+00:00",
+    "age_days_at_last_seen": 3.27,
+    "last_seen_utc": "2026-12-13T23:11:20.552780+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 1.362e-05,
+    "market_cap": 12196.0,
+    "liquidity_usd": 7862.14,
+    "dexscreener_url": "https://dexscreener.com/solana/aj9gn2jbj3tbuwobab8lbxgy4vjsg4wqvq7zq8duizur",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/DPMfWCdn5LSP16jE7LDUUKtLS13ghTLFzzqfUk2LETCH",
+    "added_at_utc": "2026-12-13T23:11:20.552780+00:00"
   }
 }
