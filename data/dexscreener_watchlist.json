@@ -17260,17 +17260,17 @@
     "name": "ZOGE",
     "pair_address": "uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye",
     "launched_at_utc": "2026-12-07T22:31:03+00:00",
-    "age_days_at_last_seen": 6.03,
-    "last_seen_utc": "2026-12-13T23:11:20.552780+00:00",
+    "age_days_at_last_seen": 6.51,
+    "last_seen_utc": "2026-12-14T10:43:38.908844+00:00",
     "boost_amount": 100.0,
     "boost_total_amount": 100.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 0.001283,
-    "market_cap": 1283001.0,
-    "liquidity_usd": 72476.93,
+    "price_usd": 0.001361,
+    "market_cap": 1361062.0,
+    "liquidity_usd": 74149.19,
     "dexscreener_url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
     "rugcheck_url": "https://rugcheck.xyz/tokens/61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
     "added_at_utc": "2026-12-10T04:35:33.009975+00:00"
@@ -17701,19 +17701,62 @@
     "name": "YHCTE",
     "pair_address": "Aj9gN2jbJ3TbUWoBAB8LbXGy4VjSG4Wqvq7ZQ8dUiZUR",
     "launched_at_utc": "2026-12-10T16:36:29+00:00",
-    "age_days_at_last_seen": 3.27,
-    "last_seen_utc": "2026-12-13T23:11:20.552780+00:00",
+    "age_days_at_last_seen": 3.75,
+    "last_seen_utc": "2026-12-14T10:43:38.908844+00:00",
     "boost_amount": 10.0,
     "boost_total_amount": 10.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 1.362e-05,
-    "market_cap": 12196.0,
-    "liquidity_usd": 7862.14,
+    "price_usd": 8.968e-06,
+    "market_cap": 8009.0,
+    "liquidity_usd": 6310.39,
     "dexscreener_url": "https://dexscreener.com/solana/aj9gn2jbj3tbuwobab8lbxgy4vjsg4wqvq7zq8duizur",
     "rugcheck_url": "https://rugcheck.xyz/tokens/DPMfWCdn5LSP16jE7LDUUKtLS13ghTLFzzqfUk2LETCH",
     "added_at_utc": "2026-12-13T23:11:20.552780+00:00"
+  },
+  "BbYjj2mdcWfs7iy5xYhVwhifYAVKk5tg6rD8spTofWdH": {
+    "token_address": "BbYjj2mdcWfs7iy5xYhVwhifYAVKk5tg6rD8spTofWdH",
+    "symbol": "SB",
+    "name": "Shrincs Book",
+    "pair_address": "6RdnmjLxfeVWFMA1LoJjKwSjyoFPck17AUFtPTTg3DsW",
+    "launched_at_utc": "2026-12-11T04:44:21+00:00",
+    "age_days_at_last_seen": 3.25,
+    "last_seen_utc": "2026-12-14T10:43:38.908844+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 5.496e-05,
+    "market_cap": 54959.0,
+    "liquidity_usd": 18767.0,
+    "dexscreener_url": "https://dexscreener.com/solana/6rdnmjlxfevwfma1lojjkwsjyofpck17auftpttg3dsw",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/BbYjj2mdcWfs7iy5xYhVwhifYAVKk5tg6rD8spTofWdH",
+    "added_at_utc": "2026-12-14T10:43:38.908844+00:00"
+  },
+  "ARgk5MstBZndJvemeUw6ic428uu7PLmiRy7Ep6Trpump": {
+    "token_address": "ARgk5MstBZndJvemeUw6ic428uu7PLmiRy7Ep6Trpump",
+    "symbol": "\tSHLEG",
+    "name": "\tSHINLEGION",
+    "pair_address": "6H3ChU2sQR5Tiks9LAvVogrtGPaYEhnS54BNAFbZ2qEU",
+    "launched_at_utc": "2026-12-11T16:11:15+00:00",
+    "age_days_at_last_seen": 2.77,
+    "last_seen_utc": "2026-12-14T10:43:38.908844+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 20.0,
+    "boost_sources": [
+      "latest-boosted",
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 1.89e-05,
+    "market_cap": 18867.0,
+    "liquidity_usd": 7730.57,
+    "dexscreener_url": "https://dexscreener.com/solana/6h3chu2sqr5tiks9lavvogrtgpayehns54bnafbz2qeu",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/ARgk5MstBZndJvemeUw6ic428uu7PLmiRy7Ep6Trpump",
+    "added_at_utc": "2026-12-14T10:43:38.908844+00:00"
   }
 }
