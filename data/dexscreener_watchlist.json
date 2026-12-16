@@ -17261,17 +17261,17 @@
     "name": "ZOGE",
     "pair_address": "uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye",
     "launched_at_utc": "2026-12-07T22:31:03+00:00",
-    "age_days_at_last_seen": 8.21,
-    "last_seen_utc": "2026-12-16T03:32:50.142278+00:00",
+    "age_days_at_last_seen": 8.68,
+    "last_seen_utc": "2026-12-16T14:51:33.281776+00:00",
     "boost_amount": 100.0,
     "boost_total_amount": 100.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 0.001321,
-    "market_cap": 1321747.0,
-    "liquidity_usd": 68864.84,
+    "price_usd": 0.00124,
+    "market_cap": 1240555.0,
+    "liquidity_usd": 65517.79,
     "dexscreener_url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
     "rugcheck_url": "https://rugcheck.xyz/tokens/61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
     "added_at_utc": "2026-12-10T04:35:33.009975+00:00"
@@ -17801,5 +17801,68 @@
     "dexscreener_url": "https://dexscreener.com/solana/3ccvscd2f8qqabqvda5aqgnudqz9vqk887zcemcehvds",
     "rugcheck_url": "https://rugcheck.xyz/tokens/Fd2UyMoRrP4McB2f5SUHuhC1oHrMFrjoLi8iSE3Fpump",
     "added_at_utc": "2026-12-16T03:32:50.142278+00:00"
+  },
+  "GawkVKyEyPUzFGLXa5P2KK3cHyzsVhBzzGfspckCpump": {
+    "token_address": "GawkVKyEyPUzFGLXa5P2KK3cHyzsVhBzzGfspckCpump",
+    "symbol": "$Popen",
+    "name": "Popen",
+    "pair_address": "DvaWmbXAAiwSWa8Gcd8y64yazXfTStST5sHohod2kMP4",
+    "launched_at_utc": "2026-12-14T12:18:02+00:00",
+    "age_days_at_last_seen": 2.11,
+    "last_seen_utc": "2026-12-16T14:51:33.281776+00:00",
+    "boost_amount": 30.0,
+    "boost_total_amount": 30.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 1.487e-05,
+    "market_cap": 10083.0,
+    "liquidity_usd": 6595.55,
+    "dexscreener_url": "https://dexscreener.com/solana/dvawmbxaaiwswa8gcd8y64yazxftstst5shohod2kmp4",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/GawkVKyEyPUzFGLXa5P2KK3cHyzsVhBzzGfspckCpump",
+    "added_at_utc": "2026-12-16T14:51:33.281776+00:00"
+  },
+  "FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa": {
+    "token_address": "FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa",
+    "symbol": "ALPHA",
+    "name": "ALPHA",
+    "pair_address": "H9U5CjFbVx5p69FwdUWQJYHevoUUi2rpDQf5koG3mpvk",
+    "launched_at_utc": "2026-12-14T15:00:04+00:00",
+    "age_days_at_last_seen": 1.99,
+    "last_seen_utc": "2026-12-16T14:51:33.281776+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 6.919e-06,
+    "market_cap": 6919.17,
+    "liquidity_usd": null,
+    "dexscreener_url": "https://dexscreener.com/solana/h9u5cjfbvx5p69fwduwqjyhevouui2rpdqf5kog3mpvk",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa",
+    "added_at_utc": "2026-12-16T14:51:33.281776+00:00"
+  },
+  "DZfGSNrEgLyrreUMMF7uYvLPosPVtY7xbEimBwc8pump": {
+    "token_address": "DZfGSNrEgLyrreUMMF7uYvLPosPVtY7xbEimBwc8pump",
+    "symbol": "COWORKER",
+    "name": "coworker",
+    "pair_address": "GbeKPEhcmDKkVrzHJcJhZMg74GZhU1XTcPa3rfJd2a8D",
+    "launched_at_utc": "2026-12-12T22:36:14+00:00",
+    "age_days_at_last_seen": 3.68,
+    "last_seen_utc": "2026-12-16T14:51:33.281776+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 9.764e-05,
+    "market_cap": 97645.0,
+    "liquidity_usd": 33615.87,
+    "dexscreener_url": "https://dexscreener.com/solana/gbekpehcmdkkvrzhjcjhzmg74gzhu1xtcpa3rfjd2a8d",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/DZfGSNrEgLyrreUMMF7uYvLPosPVtY7xbEimBwc8pump",
+    "added_at_utc": "2026-12-16T14:51:33.281776+00:00"
   }
 }
