@@ -17261,17 +17261,17 @@
     "name": "ZOGE",
     "pair_address": "uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye",
     "launched_at_utc": "2026-12-07T22:31:03+00:00",
-    "age_days_at_last_seen": 9.0,
-    "last_seen_utc": "2026-12-16T22:27:29.857128+00:00",
+    "age_days_at_last_seen": 9.17,
+    "last_seen_utc": "2026-12-17T02:40:05.336893+00:00",
     "boost_amount": 100.0,
     "boost_total_amount": 100.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 0.001305,
-    "market_cap": 1305142.0,
-    "liquidity_usd": 68855.73,
+    "price_usd": 0.001328,
+    "market_cap": 1328946.0,
+    "liquidity_usd": 70793.58,
     "dexscreener_url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
     "rugcheck_url": "https://rugcheck.xyz/tokens/61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
     "added_at_utc": "2026-12-10T04:35:33.009975+00:00"
@@ -17892,8 +17892,8 @@
     "name": "Valorix",
     "pair_address": "7SNPr37WcjWhjS6YF5pjFo5dvqytLfvsbAAjGaWvEYA7",
     "launched_at_utc": "2026-12-09T21:29:32+00:00",
-    "age_days_at_last_seen": 7.04,
-    "last_seen_utc": "2026-12-16T22:27:29.857128+00:00",
+    "age_days_at_last_seen": 7.22,
+    "last_seen_utc": "2026-12-17T02:40:05.336893+00:00",
     "boost_amount": 10.0,
     "boost_total_amount": 10.0,
     "boost_sources": [
@@ -17913,17 +17913,17 @@
     "name": "World in a Pocket",
     "pair_address": "GQbipVnh4XNoa3x79Mgvicma3QhUHgiK2xHYgYysU2H1",
     "launched_at_utc": "2026-12-14T12:38:50+00:00",
-    "age_days_at_last_seen": 2.41,
-    "last_seen_utc": "2026-12-16T22:27:29.857128+00:00",
+    "age_days_at_last_seen": 2.58,
+    "last_seen_utc": "2026-12-17T02:40:05.336893+00:00",
     "boost_amount": 10.0,
     "boost_total_amount": 10.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 1.254e-05,
-    "market_cap": 12547.0,
-    "liquidity_usd": 5977.44,
+    "price_usd": 1.396e-05,
+    "market_cap": 13970.0,
+    "liquidity_usd": 6412.54,
     "dexscreener_url": "https://dexscreener.com/solana/gqbipvnh4xnoa3x79mgvicma3qhuhgik2xhygyysu2h1",
     "rugcheck_url": "https://rugcheck.xyz/tokens/G8EnsDa8jDHTpDF7ac77fCjsMbd4i95NZPiYXkfjpump",
     "added_at_utc": "2026-12-16T22:27:29.857128+00:00"
@@ -17955,17 +17955,17 @@
     "name": "BitBalls",
     "pair_address": "8QKm39V2nWb5rXUaHkyYfczfCVXXkcyXk5sXTjdUmMDv",
     "launched_at_utc": "2026-12-15T22:14:38+00:00",
-    "age_days_at_last_seen": 1.01,
-    "last_seen_utc": "2026-12-16T22:27:29.857128+00:00",
+    "age_days_at_last_seen": 1.18,
+    "last_seen_utc": "2026-12-17T02:40:05.336893+00:00",
     "boost_amount": 100.0,
     "boost_total_amount": 100.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 1.197e-06,
-    "market_cap": 1197.0,
-    "liquidity_usd": 1364.31,
+    "price_usd": 1.174e-06,
+    "market_cap": 1174.0,
+    "liquidity_usd": 1342.93,
     "dexscreener_url": "https://dexscreener.com/solana/8qkm39v2nwb5rxuahkyyfczfcvxxkcyxk5sxtjdummdv",
     "rugcheck_url": "https://rugcheck.xyz/tokens/9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump",
     "added_at_utc": "2026-12-16T22:27:29.857128+00:00"
@@ -17991,5 +17991,68 @@
     "dexscreener_url": "https://dexscreener.com/solana/3jbduph8wq8un8d7aqdqi8xpnwnzze8eu4qzuj66qtrg",
     "rugcheck_url": "https://rugcheck.xyz/tokens/8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump",
     "added_at_utc": "2026-12-16T22:27:29.857128+00:00"
+  },
+  "6v2wCqSrgJi4PjqWAcanq9g1CfJLxreMTP3JbUthpump": {
+    "token_address": "6v2wCqSrgJi4PjqWAcanq9g1CfJLxreMTP3JbUthpump",
+    "symbol": "NOVA",
+    "name": "Novaris Pay",
+    "pair_address": "HMGg6SW5Jm17jnyeDzJ2oPr7bJK7pwgwM4cjqQTuphr4",
+    "launched_at_utc": "2026-12-16T00:44:16+00:00",
+    "age_days_at_last_seen": 1.08,
+    "last_seen_utc": "2026-12-17T02:40:05.336893+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 8.457e-06,
+    "market_cap": 8457.05,
+    "liquidity_usd": null,
+    "dexscreener_url": "https://dexscreener.com/solana/hmgg6sw5jm17jnyedzj2opr7bjk7pwgwm4cjqqtuphr4",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/6v2wCqSrgJi4PjqWAcanq9g1CfJLxreMTP3JbUthpump",
+    "added_at_utc": "2026-12-17T02:40:05.336893+00:00"
+  },
+  "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH": {
+    "token_address": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH",
+    "symbol": "FINE",
+    "name": "This is fine",
+    "pair_address": "FwREH7h9YepBjvTQaH2o9J7vK3D8uuKbp8Ucim6u11dw",
+    "launched_at_utc": "2026-12-03T22:48:05+00:00",
+    "age_days_at_last_seen": 13.16,
+    "last_seen_utc": "2026-12-17T02:40:05.336893+00:00",
+    "boost_amount": 30.0,
+    "boost_total_amount": 30.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 0.0006513,
+    "market_cap": 633172.0,
+    "liquidity_usd": 50447.82,
+    "dexscreener_url": "https://dexscreener.com/solana/fwreh7h9yepbjvtqah2o9j7vk3d8uukbp8ucim6u11dw",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH",
+    "added_at_utc": "2026-12-17T02:40:05.336893+00:00"
+  },
+  "FfyvE49zLkAHTu6ENVBzKDykBr8tQija34JeKvjapump": {
+    "token_address": "FfyvE49zLkAHTu6ENVBzKDykBr8tQija34JeKvjapump",
+    "symbol": "2027",
+    "name": "Happy New Year 2027",
+    "pair_address": "HvqkAM5CkaPUPJ6qZz4E9n9h9M2adfSkSqWsqVMqTRkn",
+    "launched_at_utc": "2026-12-15T23:43:35+00:00",
+    "age_days_at_last_seen": 1.12,
+    "last_seen_utc": "2026-12-17T02:40:05.336893+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 6.529e-05,
+    "market_cap": 65236.0,
+    "liquidity_usd": 15247.5,
+    "dexscreener_url": "https://dexscreener.com/solana/hvqkam5ckapupj6qzz4e9n9h9m2adfsksqwsqvmqtrkn",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/FfyvE49zLkAHTu6ENVBzKDykBr8tQija34JeKvjapump",
+    "added_at_utc": "2026-12-17T02:40:05.336893+00:00"
   }
 }
