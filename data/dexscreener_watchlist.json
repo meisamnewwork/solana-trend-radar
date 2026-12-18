@@ -17827,20 +17827,20 @@
     "token_address": "FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa",
     "symbol": "ALPHA",
     "name": "ALPHA",
-    "pair_address": "H9U5CjFbVx5p69FwdUWQJYHevoUUi2rpDQf5koG3mpvk",
-    "launched_at_utc": "2026-12-14T15:00:04+00:00",
-    "age_days_at_last_seen": 2.31,
-    "last_seen_utc": "2026-12-16T22:27:29.857128+00:00",
+    "pair_address": "F2Wk8Hf57Nfnd6tN1fDwqBTudkoRicR5VyCHpuv38o61",
+    "launched_at_utc": "2026-12-17T05:03:26+00:00",
+    "age_days_at_last_seen": 1.78,
+    "last_seen_utc": "2026-12-18T23:40:13.510342+00:00",
     "boost_amount": 10.0,
     "boost_total_amount": 10.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 5.325e-06,
-    "market_cap": 5325.73,
-    "liquidity_usd": null,
-    "dexscreener_url": "https://dexscreener.com/solana/h9u5cjfbvx5p69fwduwqjyhevouui2rpdqf5kog3mpvk",
+    "price_usd": 2.497e-05,
+    "market_cap": 24615.0,
+    "liquidity_usd": 9340.2,
+    "dexscreener_url": "https://dexscreener.com/solana/f2wk8hf57nfnd6tn1fdwqbtudkoricr5vychpuv38o61",
     "rugcheck_url": "https://rugcheck.xyz/tokens/FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa",
     "added_at_utc": "2026-12-16T14:51:33.281776+00:00"
   },
@@ -18243,5 +18243,68 @@
     "dexscreener_url": "https://dexscreener.com/solana/bgkeduiynma5cl8k6zj5zxeyraytkesdvv413db31csv",
     "rugcheck_url": "https://rugcheck.xyz/tokens/CnBnq2K5PYGoV22AWQ7KKyDZT9qKLbPFzpMGRTLfpump",
     "added_at_utc": "2026-12-18T15:31:26.736523+00:00"
+  },
+  "8nptENgCiBUz8KqBKMffBMuavc9T5qFbstPmzZmkpump": {
+    "token_address": "8nptENgCiBUz8KqBKMffBMuavc9T5qFbstPmzZmkpump",
+    "symbol": "KILL",
+    "name": "Kill Switch ",
+    "pair_address": "4jneDFnFDHGHPm1VimA1LGmKrdF6LJmow6WjW9Wm9yvv",
+    "launched_at_utc": "2026-12-16T20:50:46+00:00",
+    "age_days_at_last_seen": 2.12,
+    "last_seen_utc": "2026-12-18T23:40:13.510342+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 3.35e-06,
+    "market_cap": 3350.95,
+    "liquidity_usd": null,
+    "dexscreener_url": "https://dexscreener.com/solana/4jnedfnfdhghpm1vima1lgmkrdf6ljmow6wjw9wm9yvv",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/8nptENgCiBUz8KqBKMffBMuavc9T5qFbstPmzZmkpump",
+    "added_at_utc": "2026-12-18T23:40:13.510342+00:00"
+  },
+  "EjHFefFvbHHt8Fzq4DnTtMLQeXCWCkybkVS5m6DWUKYa": {
+    "token_address": "EjHFefFvbHHt8Fzq4DnTtMLQeXCWCkybkVS5m6DWUKYa",
+    "symbol": "DAUNTLESS",
+    "name": "Dauntless",
+    "pair_address": "CHNLEpsmGFWTG6fRwxXZbeNyiogbsZEFSRp4sWMUhAAW",
+    "launched_at_utc": "2026-12-14T09:26:46+00:00",
+    "age_days_at_last_seen": 4.59,
+    "last_seen_utc": "2026-12-18T23:40:13.510342+00:00",
+    "boost_amount": 30.0,
+    "boost_total_amount": 30.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 4.643e-05,
+    "market_cap": 46434.0,
+    "liquidity_usd": 16147.37,
+    "dexscreener_url": "https://dexscreener.com/solana/chnlepsmgfwtg6frwxxzbenyiogbszefsrp4swmuhaaw",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/EjHFefFvbHHt8Fzq4DnTtMLQeXCWCkybkVS5m6DWUKYa",
+    "added_at_utc": "2026-12-18T23:40:13.510342+00:00"
+  },
+  "AyUXzWBfebwSSdu4jw5ENQwhPC5qHu7cRARenL4bpump": {
+    "token_address": "AyUXzWBfebwSSdu4jw5ENQwhPC5qHu7cRARenL4bpump",
+    "symbol": "TOKEN",
+    "name": "TOKEN",
+    "pair_address": "DFqUogrkS9M9EYhrhLRVFUrSA82oMj9aqJyA7r5JHwLV",
+    "launched_at_utc": "2026-12-13T18:32:58+00:00",
+    "age_days_at_last_seen": 5.21,
+    "last_seen_utc": "2026-12-18T23:40:13.510342+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 2.407e-05,
+    "market_cap": 24071.0,
+    "liquidity_usd": 9352.37,
+    "dexscreener_url": "https://dexscreener.com/solana/dfquogrks9m9eyhrhlrvfursa82omj9aqjya7r5jhwlv",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/AyUXzWBfebwSSdu4jw5ENQwhPC5qHu7cRARenL4bpump",
+    "added_at_utc": "2026-12-18T23:40:13.510342+00:00"
   }
 }
