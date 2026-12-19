@@ -18311,17 +18311,17 @@
     "name": "Robmas",
     "pair_address": "7P6GHf6QqtkiJPyGmJdv5wMtA8ecHepdg9ug9MhmxfBY",
     "launched_at_utc": "2026-12-18T00:36:40+00:00",
-    "age_days_at_last_seen": 1.58,
-    "last_seen_utc": "2026-12-19T14:38:22.002700+00:00",
+    "age_days_at_last_seen": 1.76,
+    "last_seen_utc": "2026-12-19T18:49:30.671135+00:00",
     "boost_amount": 100.0,
     "boost_total_amount": 100.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 1.293e-05,
-    "market_cap": 12859.0,
-    "liquidity_usd": 6539.8,
+    "price_usd": 5.212e-06,
+    "market_cap": 5183.0,
+    "liquidity_usd": 3753.2,
     "dexscreener_url": "https://dexscreener.com/solana/7p6ghf6qqtkijpygmjdv5wmta8echepdg9ug9mhmxfby",
     "rugcheck_url": "https://rugcheck.xyz/tokens/J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump",
     "added_at_utc": "2026-12-19T02:39:28.534276+00:00"
@@ -18374,8 +18374,29 @@
     "name": "Achi",
     "pair_address": "FXKT46S6or8Y9UgFoEBCHNfRZZH5rqGzFcWmgcMEwthw",
     "launched_at_utc": "2026-12-16T03:34:20+00:00",
-    "age_days_at_last_seen": 3.46,
-    "last_seen_utc": "2026-12-19T14:38:22.002700+00:00",
+    "age_days_at_last_seen": 3.64,
+    "last_seen_utc": "2026-12-19T18:49:30.671135+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 0.0001455,
+    "market_cap": 145334.0,
+    "liquidity_usd": 31339.35,
+    "dexscreener_url": "https://dexscreener.com/solana/fxkt46s6or8y9ugfoebchnfrzzh5rqgzfcwmgcmewthw",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
+    "added_at_utc": "2026-12-19T08:35:08.406999+00:00"
+  },
+  "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge": {
+    "token_address": "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge",
+    "symbol": "EDGE",
+    "name": "Edgenet",
+    "pair_address": "BeJ47WfcVAmvpepzqeixwoQXNGBTsCMWJF17YJWbdaKB",
+    "launched_at_utc": "2026-12-18T14:43:59+00:00",
+    "age_days_at_last_seen": 1.17,
+    "last_seen_utc": "2026-12-19T18:49:30.671135+00:00",
     "boost_amount": 10.0,
     "boost_total_amount": 20.0,
     "boost_sources": [
@@ -18383,11 +18404,32 @@
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 0.0001786,
-    "market_cap": 178339.0,
-    "liquidity_usd": 34911.36,
-    "dexscreener_url": "https://dexscreener.com/solana/fxkt46s6or8y9ugfoebchnfrzzh5rqgzfcwmgcmewthw",
-    "rugcheck_url": "https://rugcheck.xyz/tokens/7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
-    "added_at_utc": "2026-12-19T08:35:08.406999+00:00"
+    "price_usd": 2.196e-05,
+    "market_cap": 21388.0,
+    "liquidity_usd": 8845.79,
+    "dexscreener_url": "https://dexscreener.com/solana/bej47wfcvamvpepzqeixwoqxngbtscmwjf17yjwbdakb",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge",
+    "added_at_utc": "2026-12-19T18:49:30.671135+00:00"
+  },
+  "31EYrGk4m5HXz3kP3giMr5JJrgUgzyEahJjhZkLopump": {
+    "token_address": "31EYrGk4m5HXz3kP3giMr5JJrgUgzyEahJjhZkLopump",
+    "symbol": "KURO",
+    "name": "Kuro Inu",
+    "pair_address": "DSTSmaEcXMNB5ogQXyez2JptTvHX1pdifgQGstbFTYb",
+    "launched_at_utc": "2026-12-18T18:28:50+00:00",
+    "age_days_at_last_seen": 1.01,
+    "last_seen_utc": "2026-12-19T18:49:30.671135+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 1.879e-05,
+    "market_cap": 18793.72,
+    "liquidity_usd": null,
+    "dexscreener_url": "https://dexscreener.com/solana/dstsmaecxmnb5ogqxyez2jpttvhx1pdifgqgstbftyb",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/31EYrGk4m5HXz3kP3giMr5JJrgUgzyEahJjhZkLopump",
+    "added_at_utc": "2026-12-19T18:49:30.671135+00:00"
   }
 }
