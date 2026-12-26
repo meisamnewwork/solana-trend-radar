@@ -18870,17 +18870,17 @@
     "name": "Office Noun",
     "pair_address": "Fk56jfsWWSTWuxpbdBC6aWgjdKaSAC4EMhTTPkFoeURu",
     "launched_at_utc": "2026-12-21T04:51:24+00:00",
-    "age_days_at_last_seen": 3.81,
-    "last_seen_utc": "2026-12-25T00:16:53.670063+00:00",
+    "age_days_at_last_seen": 4.97,
+    "last_seen_utc": "2026-12-26T04:06:14.450080+00:00",
     "boost_amount": 30.0,
     "boost_total_amount": 30.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 6.957e-05,
-    "market_cap": 69576.0,
-    "liquidity_usd": 18390.51,
+    "price_usd": 6.207e-05,
+    "market_cap": 62076.0,
+    "liquidity_usd": 17188.22,
     "dexscreener_url": "https://dexscreener.com/solana/fk56jfswwstwuxpbdbc6awgjdkasac4emhttpkfoeuru",
     "rugcheck_url": "https://rugcheck.xyz/tokens/8eR2JE36nE1J4DDYJugm5yCE4nxEtkfkoS5eCmcg8UKu",
     "added_at_utc": "2026-12-23T20:40:07.941742+00:00"
@@ -19038,17 +19038,17 @@
     "name": "Litterbook",
     "pair_address": "HXnpgob9jAKLhYYq95F4AfqjSfjmJYEDqbec2RppMu71",
     "launched_at_utc": "2026-12-21T05:45:57+00:00",
-    "age_days_at_last_seen": 4.75,
-    "last_seen_utc": "2026-12-25T23:46:12.365229+00:00",
+    "age_days_at_last_seen": 4.93,
+    "last_seen_utc": "2026-12-26T04:06:14.450080+00:00",
     "boost_amount": 10.0,
     "boost_total_amount": 10.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 0.0001209,
-    "market_cap": 120796.0,
-    "liquidity_usd": 21904.46,
+    "price_usd": 0.0001331,
+    "market_cap": 132924.0,
+    "liquidity_usd": 22749.22,
     "dexscreener_url": "https://dexscreener.com/solana/hxnpgob9jaklhyyq95f4afqjsfjmjyedqbec2rppmu71",
     "rugcheck_url": "https://rugcheck.xyz/tokens/6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
     "added_at_utc": "2026-12-24T06:57:01.511738+00:00"
@@ -19185,18 +19185,17 @@
     "name": "ZecTerminal",
     "pair_address": "BD78xDvYTnxaGBCyttGisNMY6pmz5kdMTuZvDLQiB5mF",
     "launched_at_utc": "2026-12-24T09:06:17+00:00",
-    "age_days_at_last_seen": 1.61,
-    "last_seen_utc": "2026-12-25T23:46:12.365229+00:00",
+    "age_days_at_last_seen": 1.79,
+    "last_seen_utc": "2026-12-26T04:06:14.450080+00:00",
     "boost_amount": 10.0,
-    "boost_total_amount": 20.0,
+    "boost_total_amount": 10.0,
     "boost_sources": [
-      "latest-boosted",
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 0.0002084,
-    "market_cap": 199058.0,
-    "liquidity_usd": 45205.85,
+    "price_usd": 0.0001411,
+    "market_cap": 134765.0,
+    "liquidity_usd": 36583.26,
     "dexscreener_url": "https://dexscreener.com/solana/bd78xdvytnxagbcyttgisnmy6pmz5kdmtuzvdlqib5mf",
     "rugcheck_url": "https://rugcheck.xyz/tokens/699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
     "added_at_utc": "2026-12-25T14:17:57.092010+00:00"
@@ -19242,5 +19241,47 @@
     "dexscreener_url": "https://dexscreener.com/solana/hvtbbrmpnchrebgpskbwdcprx3m5dfadu9cgmftdg8ds",
     "rugcheck_url": "https://rugcheck.xyz/tokens/AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump",
     "added_at_utc": "2026-12-25T19:58:52.728992+00:00"
+  },
+  "J4ZkcGKp1pdvMW6w8DK2mwLVQQ5DSMD2fyHEWHYgpump": {
+    "token_address": "J4ZkcGKp1pdvMW6w8DK2mwLVQQ5DSMD2fyHEWHYgpump",
+    "symbol": "NWB",
+    "name": "Nigga Were Back",
+    "pair_address": "AJnFzEw6vtnEo7ejHU982oDyNfPTEaPKxkyferAaKkaQ",
+    "launched_at_utc": "2026-12-12T22:53:02+00:00",
+    "age_days_at_last_seen": 13.22,
+    "last_seen_utc": "2026-12-26T04:06:14.450080+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 8.258e-05,
+    "market_cap": 82590.0,
+    "liquidity_usd": 21055.52,
+    "dexscreener_url": "https://dexscreener.com/solana/ajnfzew6vtneo7ejhu982odynfpteapkxkyferaakkaq",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/J4ZkcGKp1pdvMW6w8DK2mwLVQQ5DSMD2fyHEWHYgpump",
+    "added_at_utc": "2026-12-26T04:06:14.450080+00:00"
+  },
+  "GLcWAav7RkCSppapEqaAe2r9WReYb4k2ZuuWsS7Xpump": {
+    "token_address": "GLcWAav7RkCSppapEqaAe2r9WReYb4k2ZuuWsS7Xpump",
+    "symbol": "PRIME",
+    "name": "PRIME",
+    "pair_address": "4BcEg3WY5H8CCMkfnrvYtVcR6P8viPbfnYtHPAfJFyVn",
+    "launched_at_utc": "2026-12-20T23:30:52+00:00",
+    "age_days_at_last_seen": 5.19,
+    "last_seen_utc": "2026-12-26T04:06:14.450080+00:00",
+    "boost_amount": 100.0,
+    "boost_total_amount": 100.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 1.792e-05,
+    "market_cap": 17929.87,
+    "liquidity_usd": null,
+    "dexscreener_url": "https://dexscreener.com/solana/4bceg3wy5h8ccmkfnrvytvcr6p8vipbfnythpafjfyvn",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/GLcWAav7RkCSppapEqaAe2r9WReYb4k2ZuuWsS7Xpump",
+    "added_at_utc": "2026-12-26T04:06:14.450080+00:00"
   }
 }
