@@ -19143,17 +19143,17 @@
     "name": "WHOOPZEE!",
     "pair_address": "iZn84H8FCyTs1AiF8ujUJfZkFCBNm68zy62tkRQuNKa",
     "launched_at_utc": "2026-12-23T08:32:04+00:00",
-    "age_days_at_last_seen": 4.1,
-    "last_seen_utc": "2026-12-27T10:53:36.474092+00:00",
+    "age_days_at_last_seen": 4.36,
+    "last_seen_utc": "2026-12-27T17:14:06.729744+00:00",
     "boost_amount": 30.0,
     "boost_total_amount": 30.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 2.195e-05,
-    "market_cap": 16144.0,
-    "liquidity_usd": 10381.87,
+    "price_usd": 2.236e-05,
+    "market_cap": 16448.0,
+    "liquidity_usd": 10496.75,
     "dexscreener_url": "https://dexscreener.com/solana/izn84h8fcyts1aif8ujujfzkfcbnm68zy62tkrqunka",
     "rugcheck_url": "https://rugcheck.xyz/tokens/68ZWJjjnxdnLD7p9A2qrGtSjUdNQJFW29B9haqZdTXKa",
     "added_at_utc": "2026-12-25T06:40:26.991890+00:00"
@@ -19206,17 +19206,17 @@
     "name": "Brain Blox",
     "pair_address": "Ek2LqUWXzBt3rLu7W8qZo5GBq8Piz2KKPv8qhrLesTKX",
     "launched_at_utc": "2026-12-23T19:49:55+00:00",
-    "age_days_at_last_seen": 3.03,
-    "last_seen_utc": "2026-12-26T20:29:45.001278+00:00",
-    "boost_amount": 10.0,
-    "boost_total_amount": 10.0,
+    "age_days_at_last_seen": 3.89,
+    "last_seen_utc": "2026-12-27T17:14:06.729744+00:00",
+    "boost_amount": 30.0,
+    "boost_total_amount": 30.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 6.34e-05,
-    "market_cap": 61379.0,
-    "liquidity_usd": 15754.02,
+    "price_usd": 0.0001228,
+    "market_cap": 118900.0,
+    "liquidity_usd": 22757.61,
     "dexscreener_url": "https://dexscreener.com/solana/ek2lquwxzbt3rlu7w8qzo5gbq8piz2kkpv8qhrlestkx",
     "rugcheck_url": "https://rugcheck.xyz/tokens/FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump",
     "added_at_utc": "2026-12-25T14:17:57.092010+00:00"
@@ -19409,5 +19409,47 @@
     "dexscreener_url": "https://dexscreener.com/solana/29fvv4aqglbdms9lrmz3u7t4nwzfg5b3zddkcrdcxmis",
     "rugcheck_url": "https://rugcheck.xyz/tokens/7hA2np5J82TY5FoJ4dKMoaPceQDd1QutYU1iwQKememe",
     "added_at_utc": "2026-12-27T10:53:36.474092+00:00"
+  },
+  "75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump": {
+    "token_address": "75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump",
+    "symbol": "Pyon",
+    "name": "ぴょん",
+    "pair_address": "Ez1erCioiqdBX7bKF6QhbDv3NL24gtCjKeABCt3smu9m",
+    "launched_at_utc": "2026-12-26T01:16:19+00:00",
+    "age_days_at_last_seen": 1.67,
+    "last_seen_utc": "2026-12-27T17:14:06.729744+00:00",
+    "boost_amount": 50.0,
+    "boost_total_amount": 50.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 7.665e-05,
+    "market_cap": 76509.0,
+    "liquidity_usd": 19805.77,
+    "dexscreener_url": "https://dexscreener.com/solana/ez1ercioiqdbx7bkf6qhbdv3nl24gtcjkeabct3smu9m",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump",
+    "added_at_utc": "2026-12-27T17:14:06.729744+00:00"
+  },
+  "4FZcoZCzPaUNvuE1EQi1c6rWfaQ8HtcVAnkHH5btpump": {
+    "token_address": "4FZcoZCzPaUNvuE1EQi1c6rWfaQ8HtcVAnkHH5btpump",
+    "symbol": "mewzilla",
+    "name": "mewzilla",
+    "pair_address": "94isskjuAhomGLVLpDSmUZHYaeLMtj61UtHdxvFnwyyN",
+    "launched_at_utc": "2026-12-26T15:26:23+00:00",
+    "age_days_at_last_seen": 1.07,
+    "last_seen_utc": "2026-12-27T17:14:06.729744+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 3.089e-05,
+    "market_cap": 30849.0,
+    "liquidity_usd": 10940.92,
+    "dexscreener_url": "https://dexscreener.com/solana/94isskjuahomglvlpdsmuzhyaelmtj61uthdxvfnwyyn",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/4FZcoZCzPaUNvuE1EQi1c6rWfaQ8HtcVAnkHH5btpump",
+    "added_at_utc": "2026-12-27T17:14:06.729744+00:00"
   }
 }
