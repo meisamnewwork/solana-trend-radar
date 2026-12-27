@@ -19122,17 +19122,17 @@
     "name": "AXQ",
     "pair_address": "97R4WGqDFFjxMm14gF9U4VdfWKtucx3QyyZgV4jZJ3FA",
     "launched_at_utc": "2026-12-23T09:04:56+00:00",
-    "age_days_at_last_seen": 3.78,
-    "last_seen_utc": "2026-12-27T03:49:13.297621+00:00",
+    "age_days_at_last_seen": 4.08,
+    "last_seen_utc": "2026-12-27T10:53:36.474092+00:00",
     "boost_amount": 10.0,
     "boost_total_amount": 10.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 1.261e-05,
-    "market_cap": 12612.0,
-    "liquidity_usd": 564.98,
+    "price_usd": 8.904e-06,
+    "market_cap": 8905.0,
+    "liquidity_usd": 477.95,
     "dexscreener_url": "https://dexscreener.com/solana/97r4wgqdffjxmm14gf9u4vdfwktucx3qyyzgv4jzj3fa",
     "rugcheck_url": "https://rugcheck.xyz/tokens/2CRkQyAbUyYttKbrYRoQbS1BVHdikYBBsGjbcNDC7pWc",
     "added_at_utc": "2026-12-25T00:16:53.670063+00:00"
@@ -19143,17 +19143,17 @@
     "name": "WHOOPZEE!",
     "pair_address": "iZn84H8FCyTs1AiF8ujUJfZkFCBNm68zy62tkRQuNKa",
     "launched_at_utc": "2026-12-23T08:32:04+00:00",
-    "age_days_at_last_seen": 3.34,
-    "last_seen_utc": "2026-12-26T16:45:14.198076+00:00",
+    "age_days_at_last_seen": 4.1,
+    "last_seen_utc": "2026-12-27T10:53:36.474092+00:00",
     "boost_amount": 30.0,
     "boost_total_amount": 30.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 2.606e-05,
-    "market_cap": 19167.0,
-    "liquidity_usd": 11285.06,
+    "price_usd": 2.195e-05,
+    "market_cap": 16144.0,
+    "liquidity_usd": 10381.87,
     "dexscreener_url": "https://dexscreener.com/solana/izn84h8fcyts1aif8ujujfzkfcbnm68zy62tkrqunka",
     "rugcheck_url": "https://rugcheck.xyz/tokens/68ZWJjjnxdnLD7p9A2qrGtSjUdNQJFW29B9haqZdTXKa",
     "added_at_utc": "2026-12-25T06:40:26.991890+00:00"
@@ -19388,5 +19388,26 @@
     "dexscreener_url": "https://dexscreener.com/solana/hqxdnzaxuviufmqa2paxavgew8dh3snuunhm8xsg6f11",
     "rugcheck_url": "https://rugcheck.xyz/tokens/mamZzmVrpyXdS9nzpaCUv4F4VDAkmixFW8Fu7z6pump",
     "added_at_utc": "2026-12-26T23:55:15.654425+00:00"
+  },
+  "7hA2np5J82TY5FoJ4dKMoaPceQDd1QutYU1iwQKememe": {
+    "token_address": "7hA2np5J82TY5FoJ4dKMoaPceQDd1QutYU1iwQKememe",
+    "symbol": "MEMET",
+    "name": "MemeTrader",
+    "pair_address": "29Fvv4aQGLbDms9LrMZ3U7T4NWZFg5B3ZddKCRDCxmiS",
+    "launched_at_utc": "2026-12-16T03:35:41+00:00",
+    "age_days_at_last_seen": 11.3,
+    "last_seen_utc": "2026-12-27T10:53:36.474092+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 3.346e-05,
+    "market_cap": 31465.0,
+    "liquidity_usd": 11916.14,
+    "dexscreener_url": "https://dexscreener.com/solana/29fvv4aqglbdms9lrmz3u7t4nwzfg5b3zddkcrdcxmis",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/7hA2np5J82TY5FoJ4dKMoaPceQDd1QutYU1iwQKememe",
+    "added_at_utc": "2026-12-27T10:53:36.474092+00:00"
   }
 }
