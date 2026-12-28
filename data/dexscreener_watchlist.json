@@ -19542,17 +19542,17 @@
     "name": "Solana Testnet Miner",
     "pair_address": "7Xsa3Xy83rkH2bBDo47mScyG8kXCxKyg7D3enyRNQqMa",
     "launched_at_utc": "2026-12-27T06:15:04+00:00",
-    "age_days_at_last_seen": 1.1,
-    "last_seen_utc": "2026-12-28T08:40:15.293281+00:00",
+    "age_days_at_last_seen": 1.55,
+    "last_seen_utc": "2026-12-28T19:26:03.506940+00:00",
     "boost_amount": 10.0,
     "boost_total_amount": 10.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 9.504e-05,
-    "market_cap": 94616.0,
-    "liquidity_usd": 20954.59,
+    "price_usd": 0.0001057,
+    "market_cap": 105231.0,
+    "liquidity_usd": 22470.2,
     "dexscreener_url": "https://dexscreener.com/solana/7xsa3xy83rkh2bbdo47mscyg8kxcxkyg7d3enyrnqqma",
     "rugcheck_url": "https://rugcheck.xyz/tokens/DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump",
     "added_at_utc": "2026-12-28T08:40:15.293281+00:00"
@@ -19577,5 +19577,47 @@
     "dexscreener_url": "https://dexscreener.com/solana/a3arxdj1tekawqwjs9nng4ttmqxwwyatksqnntqzcd5s",
     "rugcheck_url": "https://rugcheck.xyz/tokens/CP2kMmXoJ5xVsZZpAXX7gj5ZBWbFWwqGXjqnGNnQpump",
     "added_at_utc": "2026-12-28T08:40:15.293281+00:00"
+  },
+  "4eANLP81aZmUVN3e82wPz62Z4CTTbiEvmQsB73FKpump": {
+    "token_address": "4eANLP81aZmUVN3e82wPz62Z4CTTbiEvmQsB73FKpump",
+    "symbol": "PINA",
+    "name": "Pinabull",
+    "pair_address": "2RyGKT3MvHbVym9tc5hHN2TX32N7EznhpsV2uU13YmJc",
+    "launched_at_utc": "2026-12-27T13:11:55+00:00",
+    "age_days_at_last_seen": 1.26,
+    "last_seen_utc": "2026-12-28T19:26:03.506940+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 4.593e-06,
+    "market_cap": 4593.35,
+    "liquidity_usd": null,
+    "dexscreener_url": "https://dexscreener.com/solana/2rygkt3mvhbvym9tc5hhn2tx32n7eznhpsv2uu13ymjc",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/4eANLP81aZmUVN3e82wPz62Z4CTTbiEvmQsB73FKpump",
+    "added_at_utc": "2026-12-28T19:26:03.506940+00:00"
+  },
+  "BMpQiVuGHnc4tMapd6xnUTgV33HYaQJn8SpAP6WSpump": {
+    "token_address": "BMpQiVuGHnc4tMapd6xnUTgV33HYaQJn8SpAP6WSpump",
+    "symbol": "FREN",
+    "name": "FREN COIN",
+    "pair_address": "5bVZmPXUCyatWDHzGovBqrNwvfHRu6R8vTTou15SqoQP",
+    "launched_at_utc": "2026-12-27T17:36:27+00:00",
+    "age_days_at_last_seen": 1.08,
+    "last_seen_utc": "2026-12-28T19:26:03.506940+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 9.284e-06,
+    "market_cap": 9284.69,
+    "liquidity_usd": null,
+    "dexscreener_url": "https://dexscreener.com/solana/5bvzmpxucyatwdhzgovbqrnwvfhru6r8vttou15sqoqp",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/BMpQiVuGHnc4tMapd6xnUTgV33HYaQJn8SpAP6WSpump",
+    "added_at_utc": "2026-12-28T19:26:03.506940+00:00"
   }
 }
