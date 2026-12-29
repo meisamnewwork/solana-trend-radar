@@ -19521,17 +19521,17 @@
     "name": "Baby Zoge",
     "pair_address": "3qGy4xTzZKj4gd1icnSHbhzxvPK2WHsjAoonbk4Qzyjp",
     "launched_at_utc": "2026-12-27T00:57:00+00:00",
-    "age_days_at_last_seen": 2.71,
-    "last_seen_utc": "2026-12-29T17:56:37.522663+00:00",
+    "age_days_at_last_seen": 2.92,
+    "last_seen_utc": "2026-12-29T23:03:33.047198+00:00",
     "boost_amount": 30.0,
     "boost_total_amount": 30.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 0.0001189,
-    "market_cap": 114873.0,
-    "liquidity_usd": 30009.07,
+    "price_usd": 9.781e-05,
+    "market_cap": 94459.0,
+    "liquidity_usd": 27088.29,
     "dexscreener_url": "https://dexscreener.com/solana/3qgy4xtzzkj4gd1icnshbhzxvpk2whsjaoonbk4qzyjp",
     "rugcheck_url": "https://rugcheck.xyz/tokens/7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump",
     "added_at_utc": "2026-12-28T01:28:37.648551+00:00"
@@ -19710,17 +19710,17 @@
     "name": "401Crypto",
     "pair_address": "DfKL36Vun8Hoo8zSTyH7u1ZaywvDLr7otXi3GatXUcww",
     "launched_at_utc": "2026-12-27T06:10:12+00:00",
-    "age_days_at_last_seen": 2.49,
-    "last_seen_utc": "2026-12-29T17:56:37.522663+00:00",
+    "age_days_at_last_seen": 2.7,
+    "last_seen_utc": "2026-12-29T23:03:33.047198+00:00",
     "boost_amount": 100.0,
     "boost_total_amount": 100.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 0.001367,
-    "market_cap": 4559.0,
-    "liquidity_usd": 2571.73,
+    "price_usd": 0.003088,
+    "market_cap": 10295.0,
+    "liquidity_usd": 3871.55,
     "dexscreener_url": "https://dexscreener.com/solana/dfkl36vun8hoo8zstyh7u1zaywvdlr7otxi3gatxucww",
     "rugcheck_url": "https://rugcheck.xyz/tokens/MPfRCfwSjnd7LsRncdezJMFWAFBbdCioPERF1TaxMBP",
     "added_at_utc": "2026-12-29T10:00:15.405404+00:00"
@@ -19745,5 +19745,26 @@
     "dexscreener_url": "https://dexscreener.com/solana/d78nd2naodcqbxmrappzmkgu2vppepqerytgjp1bu7wa",
     "rugcheck_url": "https://rugcheck.xyz/tokens/CbbXpUj7RGKHcwvHBjFsHVZKKHGW9n3EdCRScTYZQMki",
     "added_at_utc": "2026-12-29T17:56:37.522663+00:00"
+  },
+  "34Jz8bcs9CBsx4doEG1zHMBoAjNiRvCqeqThWnjVpump": {
+    "token_address": "34Jz8bcs9CBsx4doEG1zHMBoAjNiRvCqeqThWnjVpump",
+    "symbol": "WDOG",
+    "name": "Watchdog",
+    "pair_address": "iMAnx7p1bskJkSWp1jyqWRreZ1KFZVQajnbP2fevnSe",
+    "launched_at_utc": "2026-12-24T05:42:59+00:00",
+    "age_days_at_last_seen": 5.72,
+    "last_seen_utc": "2026-12-29T23:03:33.047198+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 2.151e-06,
+    "market_cap": 2151.4,
+    "liquidity_usd": null,
+    "dexscreener_url": "https://dexscreener.com/solana/imanx7p1bskjkswp1jyqwrrez1kfzvqajnbp2fevnse",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/34Jz8bcs9CBsx4doEG1zHMBoAjNiRvCqeqThWnjVpump",
+    "added_at_utc": "2026-12-29T23:03:33.047198+00:00"
   }
 }
