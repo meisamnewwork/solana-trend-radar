@@ -19521,17 +19521,17 @@
     "name": "Baby Zoge",
     "pair_address": "3qGy4xTzZKj4gd1icnSHbhzxvPK2WHsjAoonbk4Qzyjp",
     "launched_at_utc": "2026-12-27T00:57:00+00:00",
-    "age_days_at_last_seen": 3.11,
-    "last_seen_utc": "2026-12-30T03:29:49.637160+00:00",
+    "age_days_at_last_seen": 3.73,
+    "last_seen_utc": "2026-12-30T18:25:04.286723+00:00",
     "boost_amount": 30.0,
     "boost_total_amount": 30.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 0.0001116,
-    "market_cap": 107869.0,
-    "liquidity_usd": 29261.01,
+    "price_usd": 0.0001202,
+    "market_cap": 116100.0,
+    "liquidity_usd": 31481.33,
     "dexscreener_url": "https://dexscreener.com/solana/3qgy4xtzzkj4gd1icnshbhzxvpk2whsjaoonbk4qzyjp",
     "rugcheck_url": "https://rugcheck.xyz/tokens/7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump",
     "added_at_utc": "2026-12-28T01:28:37.648551+00:00"
@@ -19542,17 +19542,17 @@
     "name": "Solana Testnet Miner",
     "pair_address": "7Xsa3Xy83rkH2bBDo47mScyG8kXCxKyg7D3enyRNQqMa",
     "launched_at_utc": "2026-12-27T06:15:04+00:00",
-    "age_days_at_last_seen": 2.49,
-    "last_seen_utc": "2026-12-29T17:56:37.522663+00:00",
-    "boost_amount": 10.0,
-    "boost_total_amount": 10.0,
+    "age_days_at_last_seen": 3.51,
+    "last_seen_utc": "2026-12-30T18:25:04.286723+00:00",
+    "boost_amount": 30.0,
+    "boost_total_amount": 30.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 4.392e-05,
-    "market_cap": 41514.0,
-    "liquidity_usd": 14336.08,
+    "price_usd": 5.172e-05,
+    "market_cap": 47307.0,
+    "liquidity_usd": 15773.3,
     "dexscreener_url": "https://dexscreener.com/solana/7xsa3xy83rkh2bbdo47mscyg8kxcxkyg7d3enyrnqqma",
     "rugcheck_url": "https://rugcheck.xyz/tokens/DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump",
     "added_at_utc": "2026-12-28T08:40:15.293281+00:00"
@@ -19814,17 +19814,17 @@
     "name": "Spoderman Fidel",
     "pair_address": "Yrbx4c9HthD3BaLkdLwoFu8UdG12jjKgQX79E5FkP79",
     "launched_at_utc": "2026-12-29T04:03:27+00:00",
-    "age_days_at_last_seen": 1.3,
-    "last_seen_utc": "2026-12-30T11:08:47.596314+00:00",
+    "age_days_at_last_seen": 1.6,
+    "last_seen_utc": "2026-12-30T18:25:04.286723+00:00",
     "boost_amount": 100.0,
     "boost_total_amount": 100.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 0.0001114,
-    "market_cap": 105896.0,
-    "liquidity_usd": 25624.11,
+    "price_usd": 6.567e-05,
+    "market_cap": 62424.0,
+    "liquidity_usd": 19277.2,
     "dexscreener_url": "https://dexscreener.com/solana/yrbx4c9hthd3balkdlwofu8udg12jjkgqx79e5fkp79",
     "rugcheck_url": "https://rugcheck.xyz/tokens/4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump",
     "added_at_utc": "2026-12-30T11:08:47.596314+00:00"
@@ -19849,5 +19849,26 @@
     "dexscreener_url": "https://dexscreener.com/solana/7syyktq7sd5rwb3a2vmrrsgwwkpjmhqrm4zbxf7tmege",
     "rugcheck_url": "https://rugcheck.xyz/tokens/2tCcEZEBqnfmYZELvBY92iuXHaUKQjNg3EbMnc585G5R",
     "added_at_utc": "2026-12-30T11:08:47.596314+00:00"
+  },
+  "BkSTySGLm7QmaPPRWZoghdgAfrrSBjiWULrdb7zzDC2c": {
+    "token_address": "BkSTySGLm7QmaPPRWZoghdgAfrrSBjiWULrdb7zzDC2c",
+    "symbol": "dank",
+    "name": "dank memes",
+    "pair_address": "9EvfrHkDAm1RqykvBjXAcW8Z5gCz18jHGTHsU56eEDM4",
+    "launched_at_utc": "2026-12-29T15:58:10+00:00",
+    "age_days_at_last_seen": 1.1,
+    "last_seen_utc": "2026-12-30T18:25:04.286723+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 1.96e-05,
+    "market_cap": 18836.0,
+    "liquidity_usd": 8133.66,
+    "dexscreener_url": "https://dexscreener.com/solana/9evfrhkdam1rqykvbjxacw8z5gcz18jhgthsu56eedm4",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/BkSTySGLm7QmaPPRWZoghdgAfrrSBjiWULrdb7zzDC2c",
+    "added_at_utc": "2026-12-30T18:25:04.286723+00:00"
   }
 }
