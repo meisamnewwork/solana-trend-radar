@@ -19521,17 +19521,17 @@
     "name": "Baby Zoge",
     "pair_address": "3qGy4xTzZKj4gd1icnSHbhzxvPK2WHsjAoonbk4Qzyjp",
     "launched_at_utc": "2026-12-27T00:57:00+00:00",
-    "age_days_at_last_seen": 4.15,
-    "last_seen_utc": "2026-12-31T04:39:41.592345+00:00",
+    "age_days_at_last_seen": 4.49,
+    "last_seen_utc": "2026-12-31T12:43:20.148620+00:00",
     "boost_amount": 30.0,
     "boost_total_amount": 30.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 0.00014,
-    "market_cap": 135226.0,
-    "liquidity_usd": 35178.72,
+    "price_usd": 0.0001203,
+    "market_cap": 116195.0,
+    "liquidity_usd": 33327.3,
     "dexscreener_url": "https://dexscreener.com/solana/3qgy4xtzzkj4gd1icnshbhzxvpk2whsjaoonbk4qzyjp",
     "rugcheck_url": "https://rugcheck.xyz/tokens/7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump",
     "added_at_utc": "2026-12-28T01:28:37.648551+00:00"
@@ -19730,17 +19730,17 @@
     "name": "[MKI.AnTT] ",
     "pair_address": "D78ND2nAoDcqBXMRaPPZMKGu2vPpePQerYtgjp1Bu7wa",
     "launched_at_utc": "2026-12-28T04:11:51+00:00",
-    "age_days_at_last_seen": 3.02,
-    "last_seen_utc": "2026-12-31T04:39:41.592345+00:00",
+    "age_days_at_last_seen": 3.36,
+    "last_seen_utc": "2026-12-31T12:43:20.148620+00:00",
     "boost_amount": 30.0,
     "boost_total_amount": 30.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 2.488e-05,
-    "market_cap": 24754.0,
-    "liquidity_usd": 9924.09,
+    "price_usd": 2.707e-05,
+    "market_cap": 26936.0,
+    "liquidity_usd": 10371.2,
     "dexscreener_url": "https://dexscreener.com/solana/d78nd2naodcqbxmrappzmkgu2vppepqerytgjp1bu7wa",
     "rugcheck_url": "https://rugcheck.xyz/tokens/CbbXpUj7RGKHcwvHBjFsHVZKKHGW9n3EdCRScTYZQMki",
     "added_at_utc": "2026-12-29T17:56:37.522663+00:00"
@@ -19933,5 +19933,25 @@
     "dexscreener_url": "https://dexscreener.com/solana/gwyhfuxdp69fjdbqdtnuamyruv8wdoa26nvnbncvnut",
     "rugcheck_url": "https://rugcheck.xyz/tokens/6f4cHAj5UuhP4fFsghWGZXVsSLumaU51np2kHjGXpump",
     "added_at_utc": "2026-12-31T04:39:41.592345+00:00"
+  },
+  "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": {
+    "token_address": "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump",
+    "symbol": "Cheese",
+    "name": "치즈호랑이",
+    "pair_address": "9ZQxp6KhtP1382cCowMrruP1FiuUEn5QqP6SxW51ZQ5a",
+    "launched_at_utc": "2026-12-20T18:06:17+00:00",
+    "age_days_at_last_seen": 10.78,
+    "last_seen_utc": "2026-12-31T12:43:20.148620+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted"
+    ],
+    "price_usd": 8.978e-05,
+    "market_cap": 85227.0,
+    "liquidity_usd": 24419.94,
+    "dexscreener_url": "https://dexscreener.com/solana/9zqxp6khtp1382ccowmrrup1fiuuen5qqp6sxw51zq5a",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump",
+    "added_at_utc": "2026-12-31T12:43:20.148620+00:00"
   }
 }
