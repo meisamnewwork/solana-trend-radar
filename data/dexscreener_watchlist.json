@@ -19017,8 +19017,8 @@
     "name": "Buster",
     "pair_address": "7hcZUWh3PfyujWi4oiVx3sJ6anJBC2WxLrj2BMVMhRm1",
     "launched_at_utc": "2026-12-20T04:06:20+00:00",
-    "age_days_at_last_seen": 5.42,
-    "last_seen_utc": "2026-12-25T14:17:57.092010+00:00",
+    "age_days_at_last_seen": 11.67,
+    "last_seen_utc": "2026-12-31T20:14:45.941923+00:00",
     "boost_amount": 10.0,
     "boost_total_amount": 10.0,
     "boost_sources": [
@@ -19521,17 +19521,17 @@
     "name": "Baby Zoge",
     "pair_address": "3qGy4xTzZKj4gd1icnSHbhzxvPK2WHsjAoonbk4Qzyjp",
     "launched_at_utc": "2026-12-27T00:57:00+00:00",
-    "age_days_at_last_seen": 4.49,
-    "last_seen_utc": "2026-12-31T12:43:20.148620+00:00",
-    "boost_amount": 30.0,
-    "boost_total_amount": 30.0,
+    "age_days_at_last_seen": 4.8,
+    "last_seen_utc": "2026-12-31T20:14:45.941923+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
     "boost_sources": [
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 0.0001203,
-    "market_cap": 116195.0,
-    "liquidity_usd": 33327.3,
+    "price_usd": 9.903e-05,
+    "market_cap": 95641.0,
+    "liquidity_usd": 29704.2,
     "dexscreener_url": "https://dexscreener.com/solana/3qgy4xtzzkj4gd1icnshbhzxvpk2whsjaoonbk4qzyjp",
     "rugcheck_url": "https://rugcheck.xyz/tokens/7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump",
     "added_at_utc": "2026-12-28T01:28:37.648551+00:00"
@@ -19940,18 +19940,40 @@
     "name": "치즈호랑이",
     "pair_address": "9ZQxp6KhtP1382cCowMrruP1FiuUEn5QqP6SxW51ZQ5a",
     "launched_at_utc": "2026-12-20T18:06:17+00:00",
-    "age_days_at_last_seen": 10.78,
-    "last_seen_utc": "2026-12-31T12:43:20.148620+00:00",
+    "age_days_at_last_seen": 11.09,
+    "last_seen_utc": "2026-12-31T20:14:45.941923+00:00",
     "boost_amount": 10.0,
     "boost_total_amount": 10.0,
     "boost_sources": [
-      "latest-boosted"
+      "latest-boosted",
+      "top-boosted"
     ],
-    "price_usd": 8.978e-05,
-    "market_cap": 85227.0,
-    "liquidity_usd": 24419.94,
+    "price_usd": 8.604e-05,
+    "market_cap": 81682.0,
+    "liquidity_usd": 23450.72,
     "dexscreener_url": "https://dexscreener.com/solana/9zqxp6khtp1382ccowmrrup1fiuuen5qqp6sxw51zq5a",
     "rugcheck_url": "https://rugcheck.xyz/tokens/5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump",
     "added_at_utc": "2026-12-31T12:43:20.148620+00:00"
+  },
+  "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump": {
+    "token_address": "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump",
+    "symbol": "ZMASK",
+    "name": "The Mask Of Z",
+    "pair_address": "5FLPhfFhbntbwgzbhBfz2DbiWXvZtatxNRsAmHVCGKsu",
+    "launched_at_utc": "2026-12-30T14:37:11+00:00",
+    "age_days_at_last_seen": 1.23,
+    "last_seen_utc": "2026-12-31T20:14:45.941923+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 7.643e-05,
+    "market_cap": 73725.0,
+    "liquidity_usd": 24386.27,
+    "dexscreener_url": "https://dexscreener.com/solana/5flphffhbntbwgzbhbfz2dbiwxvztatxnrsamhvcgksu",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump",
+    "added_at_utc": "2026-12-31T20:14:45.941923+00:00"
   }
 }
