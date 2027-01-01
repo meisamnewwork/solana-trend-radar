@@ -20081,5 +20081,89 @@
     "dexscreener_url": "https://dexscreener.com/solana/ehz7z9shhuvt1ugektsbws5nxo4rrzxnivdqt4tnxtyf",
     "rugcheck_url": "https://rugcheck.xyz/tokens/HeopnBMzG1T6WWDrTQu1P4jP2645TeNCCadb7npmpump",
     "added_at_utc": "2027-01-01T08:40:51.096045+00:00"
+  },
+  "9PYSXuv2ovZLRA3KWxBtHGNCThsBEYgkiEbVJXpApump": {
+    "token_address": "9PYSXuv2ovZLRA3KWxBtHGNCThsBEYgkiEbVJXpApump",
+    "symbol": "ADPT",
+    "name": "Adapt Protocol",
+    "pair_address": "4YmYHb7DAJAtu4Fw1Mn6A4aLQoNaBeJqDS4NGiH7QU6i",
+    "launched_at_utc": "2026-12-28T23:12:23+00:00",
+    "age_days_at_last_seen": 3.74,
+    "last_seen_utc": "2027-01-01T16:55:26.605575+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 5.554e-05,
+    "market_cap": 54267.0,
+    "liquidity_usd": 14398.14,
+    "dexscreener_url": "https://dexscreener.com/solana/4ymyhb7dajatu4fw1mn6a4alqonabejqds4ngih7qu6i",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/9PYSXuv2ovZLRA3KWxBtHGNCThsBEYgkiEbVJXpApump",
+    "added_at_utc": "2027-01-01T16:55:26.605575+00:00"
+  },
+  "96GQHCU6vBhgqzpv3ceYH1rdGMQFmJg6KwdSBimKgTWb": {
+    "token_address": "96GQHCU6vBhgqzpv3ceYH1rdGMQFmJg6KwdSBimKgTWb",
+    "symbol": "SHARP",
+    "name": "SHARP",
+    "pair_address": "DRvr1LEu9F9j3ttFPddWtvGu3arnNRQDtfL8HTDszjbL",
+    "launched_at_utc": "2026-12-30T01:17:33+00:00",
+    "age_days_at_last_seen": 2.65,
+    "last_seen_utc": "2027-01-01T16:55:26.605575+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 0.0006565,
+    "market_cap": 61289.0,
+    "liquidity_usd": 11450.8,
+    "dexscreener_url": "https://dexscreener.com/solana/drvr1leu9f9j3ttfpddwtvgu3arnnrqdtfl8htdszjbl",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/96GQHCU6vBhgqzpv3ceYH1rdGMQFmJg6KwdSBimKgTWb",
+    "added_at_utc": "2027-01-01T16:55:26.605575+00:00"
+  },
+  "AL1tEWNWANGmtXLGk1cVj3x9bsP3H54U35Mfu1vVLAMo": {
+    "token_address": "AL1tEWNWANGmtXLGk1cVj3x9bsP3H54U35Mfu1vVLAMo",
+    "symbol": "LAMOO",
+    "name": "???",
+    "pair_address": "6mQt6Doi1KX9TBYcLAAG2EbfqXVgqFh985ond1raSmeH",
+    "launched_at_utc": "2026-12-31T15:45:27+00:00",
+    "age_days_at_last_seen": 1.05,
+    "last_seen_utc": "2027-01-01T16:55:26.605575+00:00",
+    "boost_amount": 30.0,
+    "boost_total_amount": 30.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 6.709e-06,
+    "market_cap": 6652.26,
+    "liquidity_usd": null,
+    "dexscreener_url": "https://dexscreener.com/solana/6mqt6doi1kx9tbyclaag2ebfqxvgqfh985ond1rasmeh",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/AL1tEWNWANGmtXLGk1cVj3x9bsP3H54U35Mfu1vVLAMo",
+    "added_at_utc": "2027-01-01T16:55:26.605575+00:00"
+  },
+  "DLBTvHwQp9674fdpAxHDehauEXFdEgoGKbWbTRyorion": {
+    "token_address": "DLBTvHwQp9674fdpAxHDehauEXFdEgoGKbWbTRyorion",
+    "symbol": "RooWif",
+    "name": "RooWifHat",
+    "pair_address": "8mLUbJqjANJGFBwvfBC7oHBN9gC8V1qtT4cJsueeUTJ3",
+    "launched_at_utc": "2026-12-30T12:44:37+00:00",
+    "age_days_at_last_seen": 2.17,
+    "last_seen_utc": "2027-01-01T16:55:26.605575+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 2.511e-05,
+    "market_cap": 2512.0,
+    "liquidity_usd": 3370.62,
+    "dexscreener_url": "https://dexscreener.com/solana/8mlubjqjanjgfbwvfbc7ohbn9gc8v1qtt4cjsueeutj3",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/DLBTvHwQp9674fdpAxHDehauEXFdEgoGKbWbTRyorion",
+    "added_at_utc": "2027-01-01T16:55:26.605575+00:00"
   }
 }
