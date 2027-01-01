@@ -19982,8 +19982,8 @@
     "name": "Live Until 2027",
     "pair_address": "Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN",
     "launched_at_utc": "2026-12-28T03:43:48+00:00",
-    "age_days_at_last_seen": 3.9,
-    "last_seen_utc": "2027-01-01T01:25:22.710360+00:00",
+    "age_days_at_last_seen": 4.21,
+    "last_seen_utc": "2027-01-01T08:40:51.096045+00:00",
     "boost_amount": 10.0,
     "boost_total_amount": 20.0,
     "boost_sources": [
@@ -19991,9 +19991,9 @@
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 0.0004828,
-    "market_cap": 464067.0,
-    "liquidity_usd": 64094.33,
+    "price_usd": 0.000354,
+    "market_cap": 340250.0,
+    "liquidity_usd": 55418.59,
     "dexscreener_url": "https://dexscreener.com/solana/rd3cuubavp1v43qhggsqunfbpsdnbu8a7iykyvm5cdn",
     "rugcheck_url": "https://rugcheck.xyz/tokens/8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
     "added_at_utc": "2027-01-01T01:25:22.710360+00:00"
@@ -20004,17 +20004,16 @@
     "name": "HappyCoinG",
     "pair_address": "72AVVaxpdpphtdCoaGmqQDP3PCYvdhtgsoJzQMUB8zh5",
     "launched_at_utc": "2026-12-30T23:48:17+00:00",
-    "age_days_at_last_seen": 1.07,
-    "last_seen_utc": "2027-01-01T01:25:22.710360+00:00",
+    "age_days_at_last_seen": 1.37,
+    "last_seen_utc": "2027-01-01T08:40:51.096045+00:00",
     "boost_amount": 100.0,
-    "boost_total_amount": 130.0,
+    "boost_total_amount": 100.0,
     "boost_sources": [
-      "latest-boosted",
       "latest-boosted",
       "top-boosted"
     ],
-    "price_usd": 1.87e-06,
-    "market_cap": 1870.85,
+    "price_usd": 1.767e-06,
+    "market_cap": 1767.14,
     "liquidity_usd": null,
     "dexscreener_url": "https://dexscreener.com/solana/72avvaxpdpphtdcoagmqqdp3pcyvdhtgsojzqmub8zh5",
     "rugcheck_url": "https://rugcheck.xyz/tokens/42kWTfyA2SjMBc96Tt3Lm3umQTbaLYuMrRtfzxdnpump",
@@ -20040,5 +20039,47 @@
     "dexscreener_url": "https://dexscreener.com/solana/f78fqdmpm9ecxzigswmfmste6abf9qeppwuzcddtjg2e",
     "rugcheck_url": "https://rugcheck.xyz/tokens/GJQTvsarYUKemGhUdwZfJiLPKbLaoSjrQbWciZrLpump",
     "added_at_utc": "2027-01-01T01:25:22.710360+00:00"
+  },
+  "EG7yxtayxVs4U93Cg2FNV51b3nUAj11rQz6wGeq8pump": {
+    "token_address": "EG7yxtayxVs4U93Cg2FNV51b3nUAj11rQz6wGeq8pump",
+    "symbol": "LOCKEDIN",
+    "name": "Locked In",
+    "pair_address": "HGUXf54WD155XsoLzjZwfB23VZFyUsHGvEptwUvC4bMt",
+    "launched_at_utc": "2026-12-25T22:28:02+00:00",
+    "age_days_at_last_seen": 6.43,
+    "last_seen_utc": "2027-01-01T08:40:51.096045+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 1.285e-05,
+    "market_cap": 12857.88,
+    "liquidity_usd": null,
+    "dexscreener_url": "https://dexscreener.com/solana/hguxf54wd155xsolzjzwfb23vzfyushgveptwuvc4bmt",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/EG7yxtayxVs4U93Cg2FNV51b3nUAj11rQz6wGeq8pump",
+    "added_at_utc": "2027-01-01T08:40:51.096045+00:00"
+  },
+  "HeopnBMzG1T6WWDrTQu1P4jP2645TeNCCadb7npmpump": {
+    "token_address": "HeopnBMzG1T6WWDrTQu1P4jP2645TeNCCadb7npmpump",
+    "symbol": "LUNARIANS",
+    "name": "Lunarians",
+    "pair_address": "EhZ7z9shhUvT1UgEKtsBwS5nXo4rrzXNiVdqT4tNxtyf",
+    "launched_at_utc": "2026-12-31T05:41:35+00:00",
+    "age_days_at_last_seen": 1.12,
+    "last_seen_utc": "2027-01-01T08:40:51.096045+00:00",
+    "boost_amount": 10.0,
+    "boost_total_amount": 10.0,
+    "boost_sources": [
+      "latest-boosted",
+      "top-boosted"
+    ],
+    "price_usd": 9.308e-05,
+    "market_cap": 92929.0,
+    "liquidity_usd": 27442.72,
+    "dexscreener_url": "https://dexscreener.com/solana/ehz7z9shhuvt1ugektsbws5nxo4rrzxnivdqt4tnxtyf",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/HeopnBMzG1T6WWDrTQu1P4jP2645TeNCCadb7npmpump",
+    "added_at_utc": "2027-01-01T08:40:51.096045+00:00"
   }
 }
